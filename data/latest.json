@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-22T05:20:54+00:00",
+  "generated_at": "2026-12-22T05:36:02+00:00",
   "seuils": {
     "signal": 58.0,
     "alerte": 68.0,
@@ -53,7 +53,7 @@
     "risque_portefeuille_max": 0.06,
     "risque_correle_max": 0.035
   },
-  "news_summary": "80 articles retenus sur le cycle, dont 53 d'actualité internationale et 27 d'actualité de marché.\n\nSur le plan géopolitique, l'indice de tension s'établit à +0.74 sur [-1, +1] sur 49 articles porteurs. Les faits dominants : Iran war live: IRGC claims Kuwait attack; 3 Iranians killed in Iraq strike ; EN DIRECT, guerre en Ukraine : la Russie prépare de nouvelles frappes de missiles contre l ; Barrot dit être entré brièvement à Gaza alors que les frappes israéliennes se poursuivent.\n\nL'information de marché la plus chargée est négative : « Hong Kong tells crypto brokers to tighten security or halt withdrawals following string of hacks » (TheBlock, -7.6).\n\nÀ venir : Fermeture hebdomadaire (forex et indices) (dans 3 j) ; Fin de trimestre (dans 9 j) ; Emploi américain (NFP) (dans 10 j) ; Échéance électorale (annoncé par Guardian World).\n\nActifs les plus couverts : BTC-USD (10 art., -0.23), EURUSD (7 art., -0.19), ETH-USD (3 art., -0.38), DOGE-USD (1 art., -0.39).",
+  "news_summary": "80 articles retenus sur le cycle, dont 52 d'actualité internationale et 28 d'actualité de marché.\n\nSur le plan géopolitique, l'indice de tension s'établit à +0.73 sur [-1, +1] sur 48 articles porteurs. Les faits dominants : Iran war live: IRGC claims Kuwait attack; 3 Iranians killed in Iraq strike ; EN DIRECT, guerre en Ukraine : la Russie prépare de nouvelles frappes de missiles contre l ; Barrot dit être entré brièvement à Gaza alors que les frappes israéliennes se poursuivent.\n\nL'information de marché la plus chargée est négative : « Hong Kong tells crypto brokers to tighten security or halt withdrawals following string of hacks » (TheBlock, -7.6).\n\nÀ venir : Fermeture hebdomadaire (forex et indices) (dans 3 j) ; Fin de trimestre (dans 9 j) ; Emploi américain (NFP) (dans 10 j) ; Échéance électorale (annoncé par Guardian World).\n\nActifs les plus couverts : BTC-USD (11 art., -0.23), EURUSD (6 art., -0.20), ETH-USD (4 art., -0.34), SPX (1 art., -0.32).",
   "news_engine": "gabarit",
   "speeches": [],
   "mt_aliases": {
@@ -526,9 +526,9 @@
       "atr_pct": 0.48,
       "timeframe": "1h",
       "htf_alignment": "short",
-      "news_score": -0.365,
+      "news_score": -0.362,
       "news_count": 0,
-      "generated_at": "2026-12-22T05:20:54+00:00",
+      "generated_at": "2026-12-22T05:36:02+00:00",
       "bias": "short",
       "actionable": false,
       "win_prob": 0.344,
@@ -554,6 +554,113 @@
       },
       "warnings": [
         "écarté : espérance -0.007 R sous le minimum (+0.00 R) — plan fixe (2.0 R)"
+      ]
+    },
+    {
+      "symbol": "LINK-USD",
+      "label": "Chainlink",
+      "klass": "crypto",
+      "direction": "neutre",
+      "score": 61.54,
+      "raw_score": 60.23,
+      "price": 7.532,
+      "regime": {
+        "name": "tendance_baissière",
+        "trend_strength": 0.667,
+        "hurst": 0.618,
+        "vol_percentile": 0.208,
+        "quality": 0.789,
+        "choppiness": 51.5,
+        "variance_ratio": 0.762,
+        "confidence_mult": 1.0
+      },
+      "factors": [
+        {
+          "name": "trend",
+          "value": -0.5395,
+          "weight": -0.295,
+          "detail": "EMA partiellement alignées · prix à -3.0 ATR de l'EMA 50 · pente -0.10 %/bougie (R²=0.79)",
+          "contribution": 0.1592
+        },
+        {
+          "name": "momentum",
+          "value": -0.1859,
+          "weight": 0.0,
+          "detail": "MACD hist z=+0.70 · RSI 31 · ROC(10) -1.6 %",
+          "contribution": -0.0
+        },
+        {
+          "name": "mean_reversion",
+          "value": 0.8332,
+          "weight": 0.15,
+          "detail": "%B=-0.26 · RSI 31 · écart VWAP -2.3 ATR",
+          "contribution": 0.125
+        },
+        {
+          "name": "volume",
+          "value": 0.2826,
+          "weight": 0.0,
+          "detail": "volume z=-0.50 · variation 5 bougies -1.9 % · pente OBV +3.82",
+          "contribution": 0.0
+        },
+        {
+          "name": "breakout",
+          "value": -0.5219,
+          "weight": -0.165,
+          "detail": "cassure baissière du canal 20 (-0.5 ATR)",
+          "contribution": 0.0861
+        },
+        {
+          "name": "structure",
+          "value": -0.9985,
+          "weight": -0.29,
+          "detail": "Supertrend baissier · sous le nuage Ichimoku",
+          "contribution": 0.2896
+        },
+        {
+          "name": "sentiment",
+          "value": 0.0,
+          "weight": 0.1,
+          "detail": "aucune actualité rattachée",
+          "contribution": 0.0
+        }
+      ],
+      "entry": 7.532,
+      "stop": 7.38948476,
+      "target": 7.81703048,
+      "rr": 2.0,
+      "atr": 0.07125762,
+      "atr_pct": 0.95,
+      "timeframe": "1h",
+      "htf_alignment": "long",
+      "news_score": -0.282,
+      "news_count": 0,
+      "generated_at": "2026-12-22T05:36:02+00:00",
+      "bias": "long",
+      "actionable": false,
+      "win_prob": 0.346,
+      "expected_r": -0.016,
+      "stop_basis": "plan fixe (2.0 ATR)",
+      "target_basis": "plan fixe (2.0 R)",
+      "stop_strength": 0.0,
+      "obstacle": 0.0,
+      "plan_alternatives": [],
+      "mouvement": {
+        "disponible": true,
+        "var_1h": -1.65,
+        "var_24h": -3.76,
+        "var_7j": 10.42,
+        "amplitude_pct": 4.79,
+        "amplitude_ref_pct": 5.36,
+        "ampleur": 0.89,
+        "retention": 0.784,
+        "position_range": 0.014,
+        "volume_rel": 0.55,
+        "etat": "baisse ordinaire",
+        "rendu": false
+      },
+      "warnings": [
+        "écarté : espérance -0.016 R sous le minimum (+0.00 R) — plan fixe (2.0 R)"
       ]
     },
     {
@@ -633,9 +740,9 @@
       "atr_pct": 1.33,
       "timeframe": "1h",
       "htf_alignment": "short",
-      "news_score": -0.243,
+      "news_score": -0.242,
       "news_count": 0,
-      "generated_at": "2026-12-22T05:20:54+00:00",
+      "generated_at": "2026-12-22T05:36:02+00:00",
       "bias": "short",
       "actionable": false,
       "win_prob": 0.341,
@@ -664,12 +771,224 @@
       ]
     },
     {
+      "symbol": "AVAX-USD",
+      "label": "Avalanche",
+      "klass": "crypto",
+      "direction": "neutre",
+      "score": 59.34,
+      "raw_score": 58.04,
+      "price": 5.634,
+      "regime": {
+        "name": "tendance_baissière",
+        "trend_strength": 0.917,
+        "hurst": 0.59,
+        "vol_percentile": 0.126,
+        "quality": 0.896,
+        "choppiness": 51.2,
+        "variance_ratio": 0.844,
+        "confidence_mult": 1.0
+      },
+      "factors": [
+        {
+          "name": "trend",
+          "value": -0.7558,
+          "weight": -0.295,
+          "detail": "EMA 20/50/200 alignées · prix à -4.8 ATR de l'EMA 50 · pente -0.16 %/bougie (R²=0.90)",
+          "contribution": 0.223
+        },
+        {
+          "name": "momentum",
+          "value": -0.1317,
+          "weight": 0.0,
+          "detail": "MACD hist z=+1.34 · RSI 27 · ROC(10) -1.8 %",
+          "contribution": -0.0
+        },
+        {
+          "name": "mean_reversion",
+          "value": 0.8709,
+          "weight": 0.15,
+          "detail": "%B=-0.23 · RSI 27 · écart VWAP -2.5 ATR",
+          "contribution": 0.1306
+        },
+        {
+          "name": "volume",
+          "value": -0.5785,
+          "weight": 0.0,
+          "detail": "volume z=+0.62 · variation 5 bougies -1.3 % · pente OBV -3.28",
+          "contribution": -0.0
+        },
+        {
+          "name": "breakout",
+          "value": -0.8662,
+          "weight": -0.165,
+          "detail": "cassure baissière du canal 20 (-1.1 ATR)",
+          "contribution": 0.1429
+        },
+        {
+          "name": "structure",
+          "value": -0.453,
+          "weight": -0.29,
+          "detail": "Supertrend baissier · sous le nuage Ichimoku · divergence haussière : plus-bas du prix non confirmé",
+          "contribution": 0.1314
+        },
+        {
+          "name": "sentiment",
+          "value": 0.0,
+          "weight": 0.1,
+          "detail": "aucune actualité rattachée",
+          "contribution": 0.0
+        }
+      ],
+      "entry": 5.634,
+      "stop": 5.54293913,
+      "target": 5.81612175,
+      "rr": 2.0,
+      "atr": 0.04553044,
+      "atr_pct": 0.81,
+      "timeframe": "1h",
+      "htf_alignment": "long",
+      "news_score": -0.282,
+      "news_count": 0,
+      "generated_at": "2026-12-22T05:36:02+00:00",
+      "bias": "long",
+      "actionable": false,
+      "win_prob": 0.345,
+      "expected_r": -0.028,
+      "stop_basis": "plan fixe (2.0 ATR)",
+      "target_basis": "plan fixe (2.0 R)",
+      "stop_strength": 0.0,
+      "obstacle": 0.0,
+      "plan_alternatives": [],
+      "mouvement": {
+        "disponible": true,
+        "var_1h": -1.35,
+        "var_24h": -5.31,
+        "var_7j": 2.57,
+        "amplitude_pct": 6.25,
+        "amplitude_ref_pct": 5.27,
+        "ampleur": 1.19,
+        "retention": 0.85,
+        "position_range": 0.009,
+        "volume_rel": 0.6,
+        "etat": "baisse ordinaire",
+        "rendu": false
+      },
+      "warnings": [
+        "écarté : espérance -0.028 R sous le minimum (+0.00 R) — plan fixe (2.0 R)"
+      ]
+    },
+    {
+      "symbol": "SOL-USD",
+      "label": "Solana",
+      "klass": "crypto",
+      "direction": "neutre",
+      "score": 55.44,
+      "raw_score": 54.17,
+      "price": 56.83,
+      "regime": {
+        "name": "tendance_baissière",
+        "trend_strength": 0.713,
+        "hurst": 0.625,
+        "vol_percentile": 0.258,
+        "quality": 0.76,
+        "choppiness": 54.3,
+        "variance_ratio": 0.904,
+        "confidence_mult": 1.0
+      },
+      "factors": [
+        {
+          "name": "trend",
+          "value": -0.5321,
+          "weight": -0.295,
+          "detail": "EMA partiellement alignées · prix à -2.5 ATR de l'EMA 50 · pente -0.13 %/bougie (R²=0.76)",
+          "contribution": 0.157
+        },
+        {
+          "name": "momentum",
+          "value": 0.003,
+          "weight": 0.0,
+          "detail": "MACD hist z=+1.42 · RSI 35 · ROC(10) -0.6 %",
+          "contribution": 0.0
+        },
+        {
+          "name": "mean_reversion",
+          "value": 0.6998,
+          "weight": 0.15,
+          "detail": "%B=-0.08 · RSI 35 · écart VWAP -1.2 ATR",
+          "contribution": 0.105
+        },
+        {
+          "name": "volume",
+          "value": -0.1944,
+          "weight": 0.0,
+          "detail": "volume z=-0.62 · variation 5 bougies -1.8 % · pente OBV -1.17",
+          "contribution": -0.0
+        },
+        {
+          "name": "breakout",
+          "value": -0.1412,
+          "weight": -0.165,
+          "detail": "dans le canal, position 26 %",
+          "contribution": 0.0233
+        },
+        {
+          "name": "structure",
+          "value": -0.9971,
+          "weight": -0.29,
+          "detail": "Supertrend baissier · sous le nuage Ichimoku",
+          "contribution": 0.2892
+        },
+        {
+          "name": "sentiment",
+          "value": 0.0,
+          "weight": 0.1,
+          "detail": "aucune actualité rattachée",
+          "contribution": 0.0
+        }
+      ],
+      "entry": 56.83,
+      "stop": 55.6294118,
+      "target": 59.23117641,
+      "rr": 2.0,
+      "atr": 0.6002941,
+      "atr_pct": 1.06,
+      "timeframe": "1h",
+      "htf_alignment": "long",
+      "news_score": -0.282,
+      "news_count": 0,
+      "generated_at": "2026-12-22T05:36:02+00:00",
+      "bias": "long",
+      "actionable": false,
+      "win_prob": 0.339,
+      "expected_r": -0.031,
+      "stop_basis": "plan fixe (2.0 ATR)",
+      "target_basis": "plan fixe (2.0 R)",
+      "stop_strength": 0.0,
+      "obstacle": 0.0,
+      "plan_alternatives": [],
+      "mouvement": {
+        "disponible": true,
+        "var_1h": -1.75,
+        "var_24h": -4.08,
+        "var_7j": 3.16,
+        "amplitude_pct": 5.68,
+        "amplitude_ref_pct": 6.07,
+        "ampleur": 0.94,
+        "retention": 0.719,
+        "position_range": 0.167,
+        "volume_rel": 0.78,
+        "etat": "baisse ordinaire",
+        "rendu": false
+      },
+      "warnings": []
+    },
+    {
       "symbol": "SPX",
       "label": "S&P 500",
       "klass": "index",
       "direction": "neutre",
-      "score": 52.66,
-      "raw_score": -46.92,
+      "score": 55.43,
+      "raw_score": -49.53,
       "price": 7349.16015625,
       "regime": {
         "name": "tendance_haussière",
@@ -726,10 +1045,10 @@
         },
         {
           "name": "sentiment",
-          "value": 0.0,
+          "value": -0.322,
           "weight": 0.1,
-          "detail": "aucune actualité rattachée",
-          "contribution": 0.0
+          "detail": "1 article(s), sentiment pondéré -0.32",
+          "contribution": -0.0322
         }
       ],
       "entry": 7349.16015625,
@@ -740,13 +1059,13 @@
       "atr_pct": 0.38,
       "timeframe": "1h",
       "htf_alignment": "short",
-      "news_score": -0.324,
-      "news_count": 0,
-      "generated_at": "2026-12-22T05:20:54+00:00",
+      "news_score": -0.322,
+      "news_count": 1,
+      "generated_at": "2026-12-22T05:36:02+00:00",
       "bias": "short",
       "actionable": false,
-      "win_prob": 0.336,
-      "expected_r": -0.039,
+      "win_prob": 0.339,
+      "expected_r": -0.031,
       "stop_basis": "plan fixe (2.2 ATR)",
       "target_basis": "plan fixe (2.0 R)",
       "stop_strength": 0.0,
@@ -764,6 +1083,111 @@
         "position_range": 0.65,
         "volume_rel": 0.22,
         "etat": "journée calme",
+        "rendu": false
+      },
+      "warnings": []
+    },
+    {
+      "symbol": "ETH-USD",
+      "label": "Ethereum",
+      "klass": "crypto",
+      "direction": "neutre",
+      "score": 54.82,
+      "raw_score": 53.55,
+      "price": 1460.53,
+      "regime": {
+        "name": "tendance_baissière",
+        "trend_strength": 0.626,
+        "hurst": 0.611,
+        "vol_percentile": 0.403,
+        "quality": 0.695,
+        "choppiness": 49.6,
+        "variance_ratio": 0.89,
+        "confidence_mult": 1.0
+      },
+      "factors": [
+        {
+          "name": "trend",
+          "value": -0.5299,
+          "weight": -0.295,
+          "detail": "EMA partiellement alignées · prix à -2.7 ATR de l'EMA 50 · pente -0.12 %/bougie (R²=0.69)",
+          "contribution": 0.1563
+        },
+        {
+          "name": "momentum",
+          "value": -0.0061,
+          "weight": 0.0,
+          "detail": "MACD hist z=+1.62 · RSI 36 · ROC(10) -1.2 %",
+          "contribution": -0.0
+        },
+        {
+          "name": "mean_reversion",
+          "value": 0.7239,
+          "weight": 0.15,
+          "detail": "%B=-0.08 · RSI 36 · écart VWAP -1.5 ATR",
+          "contribution": 0.1086
+        },
+        {
+          "name": "volume",
+          "value": -0.3116,
+          "weight": 0.0,
+          "detail": "volume z=+1.12 · variation 5 bougies -1.6 % · pente OBV +0.15",
+          "contribution": -0.0
+        },
+        {
+          "name": "breakout",
+          "value": -0.2773,
+          "weight": -0.165,
+          "detail": "dans le canal, position 4 %",
+          "contribution": 0.0458
+        },
+        {
+          "name": "structure",
+          "value": -0.9975,
+          "weight": -0.29,
+          "detail": "Supertrend baissier · sous le nuage Ichimoku",
+          "contribution": 0.2893
+        },
+        {
+          "name": "sentiment",
+          "value": -0.338,
+          "weight": 0.1,
+          "detail": "4 article(s), sentiment pondéré -0.34",
+          "contribution": -0.0338
+        }
+      ],
+      "entry": 1460.53,
+      "stop": 1428.46255569,
+      "target": 1524.66488862,
+      "rr": 2.0,
+      "atr": 16.03372215,
+      "atr_pct": 1.1,
+      "timeframe": "1h",
+      "htf_alignment": "long",
+      "news_score": -0.338,
+      "news_count": 4,
+      "generated_at": "2026-12-22T05:36:02+00:00",
+      "bias": "long",
+      "actionable": false,
+      "win_prob": 0.338,
+      "expected_r": -0.032,
+      "stop_basis": "plan fixe (2.0 ATR)",
+      "target_basis": "plan fixe (2.0 R)",
+      "stop_strength": 0.0,
+      "obstacle": 0.0,
+      "plan_alternatives": [],
+      "mouvement": {
+        "disponible": true,
+        "var_1h": -2.07,
+        "var_24h": -3.54,
+        "var_7j": 6.21,
+        "amplitude_pct": 4.63,
+        "amplitude_ref_pct": 6.03,
+        "ampleur": 0.77,
+        "retention": 0.766,
+        "position_range": 0.032,
+        "volume_rel": 0.82,
+        "etat": "baisse ordinaire",
         "rendu": false
       },
       "warnings": []
@@ -845,9 +1269,9 @@
       "atr_pct": 0.88,
       "timeframe": "1h",
       "htf_alignment": "short",
-      "news_score": -0.243,
+      "news_score": -0.242,
       "news_count": 0,
-      "generated_at": "2026-12-22T05:20:54+00:00",
+      "generated_at": "2026-12-22T05:36:02+00:00",
       "bias": "short",
       "actionable": false,
       "win_prob": 0.342,
@@ -874,430 +1298,6 @@
       "warnings": [
         "écarté : espérance -0.042 R sous le minimum (+0.00 R) — plan fixe (2.0 R)"
       ]
-    },
-    {
-      "symbol": "XAUUSD",
-      "label": "Or / Dollar",
-      "klass": "forex",
-      "direction": "neutre",
-      "score": 41.93,
-      "raw_score": 59.63,
-      "price": 3616.5,
-      "regime": {
-        "name": "tendance_baissière",
-        "trend_strength": 0.591,
-        "hurst": 0.55,
-        "vol_percentile": 0.005,
-        "quality": 0.5,
-        "choppiness": 42.6,
-        "variance_ratio": 0.878,
-        "confidence_mult": 1.0
-      },
-      "factors": [
-        {
-          "name": "trend",
-          "value": -0.6626,
-          "weight": -0.295,
-          "detail": "EMA 20/50/200 alignées · prix à -3.8 ATR de l'EMA 50 · pente -0.03 %/bougie (R²=0.50)",
-          "contribution": 0.1955
-        },
-        {
-          "name": "momentum",
-          "value": -0.404,
-          "weight": 0.0,
-          "detail": "MACD hist z=-0.43 · RSI 28 · ROC(10) -0.8 %",
-          "contribution": -0.0
-        },
-        {
-          "name": "mean_reversion",
-          "value": 0.8216,
-          "weight": 0.15,
-          "detail": "%B=0.03 · RSI 28 · écart VWAP -2.6 ATR",
-          "contribution": 0.1232
-        },
-        {
-          "name": "volume",
-          "value": -0.2763,
-          "weight": 0.0,
-          "detail": "volume z=-1.22 · variation 5 bougies -0.5 % · pente OBV -1.45",
-          "contribution": -0.0
-        },
-        {
-          "name": "breakout",
-          "value": -0.258,
-          "weight": -0.165,
-          "detail": "dans le canal, position 7 %",
-          "contribution": 0.0426
-        },
-        {
-          "name": "structure",
-          "value": -0.9991,
-          "weight": -0.29,
-          "detail": "Supertrend baissier · sous le nuage Ichimoku",
-          "contribution": 0.2897
-        },
-        {
-          "name": "sentiment",
-          "value": 0.0,
-          "weight": 0.1,
-          "detail": "aucune actualité rattachée",
-          "contribution": 0.0
-        }
-      ],
-      "entry": 3616.5,
-      "stop": 3594.90968076,
-      "target": 3659.68063847,
-      "rr": 2.0,
-      "atr": 11.9946218,
-      "atr_pct": 0.33,
-      "timeframe": "1h",
-      "htf_alignment": "long",
-      "news_score": 0.365,
-      "news_count": 0,
-      "generated_at": "2026-12-22T05:20:54+00:00",
-      "bias": "long",
-      "actionable": false,
-      "win_prob": 0.333,
-      "expected_r": -0.042,
-      "stop_basis": "plan fixe (1.8 ATR)",
-      "target_basis": "plan fixe (2.0 R)",
-      "stop_strength": 0.0,
-      "obstacle": 0.0,
-      "plan_alternatives": [],
-      "mouvement": {
-        "disponible": true,
-        "var_1h": -0.53,
-        "var_24h": -1.62,
-        "var_7j": -2.72,
-        "amplitude_pct": 1.83,
-        "amplitude_ref_pct": 2.59,
-        "ampleur": 0.71,
-        "retention": 0.884,
-        "position_range": 0.08,
-        "volume_rel": 0.57,
-        "etat": "baisse ordinaire",
-        "rendu": false
-      },
-      "warnings": [
-        "signal contraire à l'unité de temps supérieure (unité supérieure baissière (biais -1.00))"
-      ]
-    },
-    {
-      "symbol": "LINK-USD",
-      "label": "Chainlink",
-      "klass": "crypto",
-      "direction": "neutre",
-      "score": 55.15,
-      "raw_score": 49.27,
-      "price": 7.646,
-      "regime": {
-        "name": "tendance_baissière",
-        "trend_strength": 0.644,
-        "hurst": 0.618,
-        "vol_percentile": 0.087,
-        "quality": 0.783,
-        "choppiness": 52.9,
-        "variance_ratio": 0.787,
-        "confidence_mult": 1.0
-      },
-      "factors": [
-        {
-          "name": "trend",
-          "value": -0.4639,
-          "weight": -0.295,
-          "detail": "EMA partiellement alignées · prix à -1.7 ATR de l'EMA 50 · pente -0.10 %/bougie (R²=0.78)",
-          "contribution": 0.1369
-        },
-        {
-          "name": "momentum",
-          "value": 0.0834,
-          "weight": 0.0,
-          "detail": "MACD hist z=+1.37 · RSI 40 · ROC(10) -0.1 %",
-          "contribution": 0.0
-        },
-        {
-          "name": "mean_reversion",
-          "value": 0.493,
-          "weight": 0.15,
-          "detail": "%B=0.22 · RSI 40 · écart VWAP -0.8 ATR",
-          "contribution": 0.074
-        },
-        {
-          "name": "volume",
-          "value": 0.2793,
-          "weight": 0.0,
-          "detail": "volume z=-1.53 · variation 5 bougies -0.4 % · pente OBV +3.78",
-          "contribution": 0.0
-        },
-        {
-          "name": "breakout",
-          "value": -0.074,
-          "weight": -0.165,
-          "detail": "dans le canal, position 38 % · compression Bollinger (percentile 6 %)",
-          "contribution": 0.0122
-        },
-        {
-          "name": "structure",
-          "value": -0.993,
-          "weight": -0.29,
-          "detail": "Supertrend baissier · sous le nuage Ichimoku",
-          "contribution": 0.288
-        },
-        {
-          "name": "sentiment",
-          "value": 0.0,
-          "weight": 0.1,
-          "detail": "aucune actualité rattachée",
-          "contribution": 0.0
-        }
-      ],
-      "entry": 7.646,
-      "stop": 7.52005619,
-      "target": 7.89788762,
-      "rr": 2.0,
-      "atr": 0.06297191,
-      "atr_pct": 0.82,
-      "timeframe": "1h",
-      "htf_alignment": "long",
-      "news_score": -0.284,
-      "news_count": 0,
-      "generated_at": "2026-12-22T05:20:54+00:00",
-      "bias": "long",
-      "actionable": false,
-      "win_prob": 0.339,
-      "expected_r": -0.044,
-      "stop_basis": "plan fixe (2.0 ATR)",
-      "target_basis": "plan fixe (2.0 R)",
-      "stop_strength": 0.0,
-      "obstacle": 0.0,
-      "plan_alternatives": [],
-      "mouvement": {
-        "disponible": true,
-        "var_1h": -0.16,
-        "var_24h": -2.3,
-        "var_7j": 12.1,
-        "amplitude_pct": 4.22,
-        "amplitude_ref_pct": 5.36,
-        "ampleur": 0.79,
-        "retention": 0.544,
-        "position_range": 0.251,
-        "volume_rel": 0.53,
-        "etat": "baisse ordinaire",
-        "rendu": false
-      },
-      "warnings": []
-    },
-    {
-      "symbol": "MSFT",
-      "label": "Microsoft",
-      "klass": "action",
-      "direction": "neutre",
-      "score": 61.42,
-      "raw_score": -55.27,
-      "price": 458.76000977,
-      "regime": {
-        "name": "tendance_haussière",
-        "trend_strength": 0.715,
-        "hurst": 0.511,
-        "vol_percentile": 0.647,
-        "quality": 0.784,
-        "choppiness": 34.5,
-        "variance_ratio": 1.148,
-        "confidence_mult": 1.0
-      },
-      "factors": [
-        {
-          "name": "trend",
-          "value": 0.6157,
-          "weight": -0.295,
-          "detail": "EMA partiellement alignées · prix à +3.3 ATR de l'EMA 50 · pente +0.25 %/bougie (R²=0.78)",
-          "contribution": -0.1816
-        },
-        {
-          "name": "momentum",
-          "value": 0.2858,
-          "weight": 0.0,
-          "detail": "MACD hist z=-0.11 · RSI 66 · ROC(10) +1.6 %",
-          "contribution": 0.0
-        },
-        {
-          "name": "mean_reversion",
-          "value": -0.64,
-          "weight": 0.15,
-          "detail": "%B=0.70 · RSI 66 · écart VWAP +2.2 ATR",
-          "contribution": -0.096
-        },
-        {
-          "name": "volume",
-          "value": -0.3011,
-          "weight": 0.0,
-          "detail": "volume z=-1.57 · variation 5 bougies -0.5 % · pente OBV -1.57",
-          "contribution": -0.0
-        },
-        {
-          "name": "breakout",
-          "value": 0.1611,
-          "weight": -0.165,
-          "detail": "dans le canal, position 77 %",
-          "contribution": -0.0266
-        },
-        {
-          "name": "structure",
-          "value": 0.9831,
-          "weight": -0.29,
-          "detail": "Supertrend haussier · au-dessus du nuage Ichimoku",
-          "contribution": -0.2851
-        },
-        {
-          "name": "sentiment",
-          "value": 0.0,
-          "weight": 0.1,
-          "detail": "aucune actualité rattachée",
-          "contribution": 0.0
-        }
-      ],
-      "entry": 458.76000977,
-      "stop": 467.38243358,
-      "target": 441.51516214,
-      "rr": 2.0,
-      "atr": 3.44896953,
-      "atr_pct": 0.75,
-      "timeframe": "1h",
-      "htf_alignment": "short",
-      "news_score": -0.243,
-      "news_count": 0,
-      "generated_at": "2026-12-22T05:20:54+00:00",
-      "bias": "short",
-      "actionable": false,
-      "win_prob": 0.344,
-      "expected_r": -0.048,
-      "stop_basis": "plan fixe (2.5 ATR)",
-      "target_basis": "plan fixe (2.0 R)",
-      "stop_strength": 0.0,
-      "obstacle": 0.0,
-      "plan_alternatives": [],
-      "mouvement": {
-        "disponible": true,
-        "var_1h": -0.15,
-        "var_24h": 1.33,
-        "var_7j": 7.13,
-        "amplitude_pct": 1.62,
-        "amplitude_ref_pct": 5.74,
-        "ampleur": 0.28,
-        "retention": 0.822,
-        "position_range": 0.059,
-        "volume_rel": 0.31,
-        "etat": "journée calme",
-        "rendu": false
-      },
-      "warnings": [
-        "écarté : espérance -0.048 R sous le minimum (+0.00 R) — plan fixe (2.0 R)"
-      ]
-    },
-    {
-      "symbol": "ETH-USD",
-      "label": "Ethereum",
-      "klass": "crypto",
-      "direction": "neutre",
-      "score": 37.05,
-      "raw_score": 36.2,
-      "price": 1488.69,
-      "regime": {
-        "name": "tendance_baissière",
-        "trend_strength": 0.597,
-        "hurst": 0.611,
-        "vol_percentile": 0.161,
-        "quality": 0.664,
-        "choppiness": 44.1,
-        "variance_ratio": 0.93,
-        "confidence_mult": 0.892
-      },
-      "factors": [
-        {
-          "name": "trend",
-          "value": -0.4083,
-          "weight": -0.295,
-          "detail": "EMA partiellement alignées · prix à -1.2 ATR de l'EMA 50 · pente -0.11 %/bougie (R²=0.66)",
-          "contribution": 0.1204
-        },
-        {
-          "name": "momentum",
-          "value": 0.2726,
-          "weight": 0.0,
-          "detail": "MACD hist z=+2.31 · RSI 46 · ROC(10) +0.7 %",
-          "contribution": 0.0
-        },
-        {
-          "name": "mean_reversion",
-          "value": -0.0353,
-          "weight": 0.15,
-          "detail": "%B=0.56 · RSI 46 · écart VWAP +0.2 ATR",
-          "contribution": -0.0053
-        },
-        {
-          "name": "volume",
-          "value": 0.0064,
-          "weight": 0.0,
-          "detail": "volume z=-0.77 · variation 5 bougies +0.2 % · pente OBV +0.18",
-          "contribution": 0.0
-        },
-        {
-          "name": "breakout",
-          "value": 0.0211,
-          "weight": -0.165,
-          "detail": "dans le canal, position 54 %",
-          "contribution": -0.0035
-        },
-        {
-          "name": "structure",
-          "value": -0.9847,
-          "weight": -0.29,
-          "detail": "Supertrend baissier · sous le nuage Ichimoku",
-          "contribution": 0.2856
-        },
-        {
-          "name": "sentiment",
-          "value": -0.381,
-          "weight": 0.1,
-          "detail": "3 article(s), sentiment pondéré -0.38",
-          "contribution": -0.0381
-        }
-      ],
-      "entry": 1488.69,
-      "stop": 1460.63684141,
-      "target": 1544.79631719,
-      "rr": 2.0,
-      "atr": 14.0265793,
-      "atr_pct": 0.94,
-      "timeframe": "1h",
-      "htf_alignment": "long",
-      "news_score": -0.381,
-      "news_count": 3,
-      "generated_at": "2026-12-22T05:20:54+00:00",
-      "bias": "long",
-      "actionable": false,
-      "win_prob": 0.333,
-      "expected_r": -0.053,
-      "stop_basis": "plan fixe (2.0 ATR)",
-      "target_basis": "plan fixe (2.0 R)",
-      "stop_strength": 0.0,
-      "obstacle": 0.0,
-      "plan_alternatives": [],
-      "mouvement": {
-        "disponible": true,
-        "var_1h": -0.18,
-        "var_24h": -1.68,
-        "var_7j": 8.26,
-        "amplitude_pct": 4.54,
-        "amplitude_ref_pct": 6.03,
-        "ampleur": 0.75,
-        "retention": 0.371,
-        "position_range": 0.448,
-        "volume_rel": 0.79,
-        "etat": "baisse ordinaire",
-        "rendu": false
-      },
-      "warnings": []
     }
   ],
   "agenda": {
@@ -1797,9 +1797,9 @@
       "atr_pct": 0.4,
       "timeframe": "1h",
       "htf_alignment": "short",
-      "news_score": -0.243,
+      "news_score": -0.242,
       "news_count": 0,
-      "generated_at": "2026-12-22T05:20:54+00:00",
+      "generated_at": "2026-12-22T05:36:02+00:00",
       "bias": "short",
       "actionable": false,
       "win_prob": 0.343,
@@ -1825,6 +1825,113 @@
       },
       "warnings": [
         "écarté : espérance -0.159 R sous le minimum (+0.00 R) — plan fixe (2.0 R)"
+      ]
+    },
+    {
+      "symbol": "LINK-USD",
+      "label": "Chainlink",
+      "klass": "crypto",
+      "direction": "neutre",
+      "score": 61.54,
+      "raw_score": 60.23,
+      "price": 7.532,
+      "regime": {
+        "name": "tendance_baissière",
+        "trend_strength": 0.667,
+        "hurst": 0.618,
+        "vol_percentile": 0.208,
+        "quality": 0.789,
+        "choppiness": 51.5,
+        "variance_ratio": 0.762,
+        "confidence_mult": 1.0
+      },
+      "factors": [
+        {
+          "name": "trend",
+          "value": -0.5395,
+          "weight": -0.295,
+          "detail": "EMA partiellement alignées · prix à -3.0 ATR de l'EMA 50 · pente -0.10 %/bougie (R²=0.79)",
+          "contribution": 0.1592
+        },
+        {
+          "name": "momentum",
+          "value": -0.1859,
+          "weight": 0.0,
+          "detail": "MACD hist z=+0.70 · RSI 31 · ROC(10) -1.6 %",
+          "contribution": -0.0
+        },
+        {
+          "name": "mean_reversion",
+          "value": 0.8332,
+          "weight": 0.15,
+          "detail": "%B=-0.26 · RSI 31 · écart VWAP -2.3 ATR",
+          "contribution": 0.125
+        },
+        {
+          "name": "volume",
+          "value": 0.2826,
+          "weight": 0.0,
+          "detail": "volume z=-0.50 · variation 5 bougies -1.9 % · pente OBV +3.82",
+          "contribution": 0.0
+        },
+        {
+          "name": "breakout",
+          "value": -0.5219,
+          "weight": -0.165,
+          "detail": "cassure baissière du canal 20 (-0.5 ATR)",
+          "contribution": 0.0861
+        },
+        {
+          "name": "structure",
+          "value": -0.9985,
+          "weight": -0.29,
+          "detail": "Supertrend baissier · sous le nuage Ichimoku",
+          "contribution": 0.2896
+        },
+        {
+          "name": "sentiment",
+          "value": 0.0,
+          "weight": 0.1,
+          "detail": "aucune actualité rattachée",
+          "contribution": 0.0
+        }
+      ],
+      "entry": 7.532,
+      "stop": 7.38948476,
+      "target": 7.81703048,
+      "rr": 2.0,
+      "atr": 0.07125762,
+      "atr_pct": 0.95,
+      "timeframe": "1h",
+      "htf_alignment": "long",
+      "news_score": -0.282,
+      "news_count": 0,
+      "generated_at": "2026-12-22T05:36:02+00:00",
+      "bias": "long",
+      "actionable": false,
+      "win_prob": 0.346,
+      "expected_r": -0.016,
+      "stop_basis": "plan fixe (2.0 ATR)",
+      "target_basis": "plan fixe (2.0 R)",
+      "stop_strength": 0.0,
+      "obstacle": 0.0,
+      "plan_alternatives": [],
+      "mouvement": {
+        "disponible": true,
+        "var_1h": -1.65,
+        "var_24h": -3.76,
+        "var_7j": 10.42,
+        "amplitude_pct": 4.79,
+        "amplitude_ref_pct": 5.36,
+        "ampleur": 0.89,
+        "retention": 0.784,
+        "position_range": 0.014,
+        "volume_rel": 0.55,
+        "etat": "baisse ordinaire",
+        "rendu": false
+      },
+      "warnings": [
+        "écarté : espérance -0.016 R sous le minimum (+0.00 R) — plan fixe (2.0 R)"
       ]
     },
     {
@@ -1904,9 +2011,9 @@
       "atr_pct": 0.75,
       "timeframe": "1h",
       "htf_alignment": "short",
-      "news_score": -0.243,
+      "news_score": -0.242,
       "news_count": 0,
-      "generated_at": "2026-12-22T05:20:54+00:00",
+      "generated_at": "2026-12-22T05:36:02+00:00",
       "bias": "short",
       "actionable": false,
       "win_prob": 0.344,
@@ -2011,9 +2118,9 @@
       "atr_pct": 0.48,
       "timeframe": "1h",
       "htf_alignment": "short",
-      "news_score": -0.365,
+      "news_score": -0.362,
       "news_count": 0,
-      "generated_at": "2026-12-22T05:20:54+00:00",
+      "generated_at": "2026-12-22T05:36:02+00:00",
       "bias": "short",
       "actionable": false,
       "win_prob": 0.344,
@@ -2118,9 +2225,9 @@
       "atr_pct": 0.59,
       "timeframe": "1h",
       "htf_alignment": "short",
-      "news_score": -0.243,
+      "news_score": -0.242,
       "news_count": 0,
-      "generated_at": "2026-12-22T05:20:54+00:00",
+      "generated_at": "2026-12-22T05:36:02+00:00",
       "bias": "short",
       "actionable": false,
       "win_prob": 0.339,
@@ -2146,6 +2253,113 @@
       },
       "warnings": [
         "écarté : espérance -0.084 R sous le minimum (+0.00 R) — plan fixe (2.0 R)"
+      ]
+    },
+    {
+      "symbol": "AVAX-USD",
+      "label": "Avalanche",
+      "klass": "crypto",
+      "direction": "neutre",
+      "score": 59.34,
+      "raw_score": 58.04,
+      "price": 5.634,
+      "regime": {
+        "name": "tendance_baissière",
+        "trend_strength": 0.917,
+        "hurst": 0.59,
+        "vol_percentile": 0.126,
+        "quality": 0.896,
+        "choppiness": 51.2,
+        "variance_ratio": 0.844,
+        "confidence_mult": 1.0
+      },
+      "factors": [
+        {
+          "name": "trend",
+          "value": -0.7558,
+          "weight": -0.295,
+          "detail": "EMA 20/50/200 alignées · prix à -4.8 ATR de l'EMA 50 · pente -0.16 %/bougie (R²=0.90)",
+          "contribution": 0.223
+        },
+        {
+          "name": "momentum",
+          "value": -0.1317,
+          "weight": 0.0,
+          "detail": "MACD hist z=+1.34 · RSI 27 · ROC(10) -1.8 %",
+          "contribution": -0.0
+        },
+        {
+          "name": "mean_reversion",
+          "value": 0.8709,
+          "weight": 0.15,
+          "detail": "%B=-0.23 · RSI 27 · écart VWAP -2.5 ATR",
+          "contribution": 0.1306
+        },
+        {
+          "name": "volume",
+          "value": -0.5785,
+          "weight": 0.0,
+          "detail": "volume z=+0.62 · variation 5 bougies -1.3 % · pente OBV -3.28",
+          "contribution": -0.0
+        },
+        {
+          "name": "breakout",
+          "value": -0.8662,
+          "weight": -0.165,
+          "detail": "cassure baissière du canal 20 (-1.1 ATR)",
+          "contribution": 0.1429
+        },
+        {
+          "name": "structure",
+          "value": -0.453,
+          "weight": -0.29,
+          "detail": "Supertrend baissier · sous le nuage Ichimoku · divergence haussière : plus-bas du prix non confirmé",
+          "contribution": 0.1314
+        },
+        {
+          "name": "sentiment",
+          "value": 0.0,
+          "weight": 0.1,
+          "detail": "aucune actualité rattachée",
+          "contribution": 0.0
+        }
+      ],
+      "entry": 5.634,
+      "stop": 5.54293913,
+      "target": 5.81612175,
+      "rr": 2.0,
+      "atr": 0.04553044,
+      "atr_pct": 0.81,
+      "timeframe": "1h",
+      "htf_alignment": "long",
+      "news_score": -0.282,
+      "news_count": 0,
+      "generated_at": "2026-12-22T05:36:02+00:00",
+      "bias": "long",
+      "actionable": false,
+      "win_prob": 0.345,
+      "expected_r": -0.028,
+      "stop_basis": "plan fixe (2.0 ATR)",
+      "target_basis": "plan fixe (2.0 R)",
+      "stop_strength": 0.0,
+      "obstacle": 0.0,
+      "plan_alternatives": [],
+      "mouvement": {
+        "disponible": true,
+        "var_1h": -1.35,
+        "var_24h": -5.31,
+        "var_7j": 2.57,
+        "amplitude_pct": 6.25,
+        "amplitude_ref_pct": 5.27,
+        "ampleur": 1.19,
+        "retention": 0.85,
+        "position_range": 0.009,
+        "volume_rel": 0.6,
+        "etat": "baisse ordinaire",
+        "rendu": false
+      },
+      "warnings": [
+        "écarté : espérance -0.028 R sous le minimum (+0.00 R) — plan fixe (2.0 R)"
       ]
     },
     {
@@ -2225,9 +2439,9 @@
       "atr_pct": 0.88,
       "timeframe": "1h",
       "htf_alignment": "short",
-      "news_score": -0.243,
+      "news_score": -0.242,
       "news_count": 0,
-      "generated_at": "2026-12-22T05:20:54+00:00",
+      "generated_at": "2026-12-22T05:36:02+00:00",
       "bias": "short",
       "actionable": false,
       "win_prob": 0.342,
@@ -2332,9 +2546,9 @@
       "atr_pct": 0.48,
       "timeframe": "1h",
       "htf_alignment": "short",
-      "news_score": -0.243,
+      "news_score": -0.242,
       "news_count": 0,
-      "generated_at": "2026-12-22T05:20:54+00:00",
+      "generated_at": "2026-12-22T05:36:02+00:00",
       "bias": "short",
       "actionable": false,
       "win_prob": 0.341,
@@ -2439,9 +2653,9 @@
       "atr_pct": 1.33,
       "timeframe": "1h",
       "htf_alignment": "short",
-      "news_score": -0.243,
+      "news_score": -0.242,
       "news_count": 0,
-      "generated_at": "2026-12-22T05:20:54+00:00",
+      "generated_at": "2026-12-22T05:36:02+00:00",
       "bias": "short",
       "actionable": false,
       "win_prob": 0.341,
@@ -2546,9 +2760,9 @@
       "atr_pct": 0.52,
       "timeframe": "1h",
       "htf_alignment": "short",
-      "news_score": -0.243,
+      "news_score": -0.242,
       "news_count": 0,
-      "generated_at": "2026-12-22T05:20:54+00:00",
+      "generated_at": "2026-12-22T05:36:02+00:00",
       "bias": "short",
       "actionable": false,
       "win_prob": 0.337,
@@ -2575,65 +2789,65 @@
       "warnings": []
     },
     {
-      "symbol": "LINK-USD",
-      "label": "Chainlink",
+      "symbol": "SOL-USD",
+      "label": "Solana",
       "klass": "crypto",
       "direction": "neutre",
-      "score": 55.15,
-      "raw_score": 49.27,
-      "price": 7.646,
+      "score": 55.44,
+      "raw_score": 54.17,
+      "price": 56.83,
       "regime": {
         "name": "tendance_baissière",
-        "trend_strength": 0.644,
-        "hurst": 0.618,
-        "vol_percentile": 0.087,
-        "quality": 0.783,
-        "choppiness": 52.9,
-        "variance_ratio": 0.787,
+        "trend_strength": 0.713,
+        "hurst": 0.625,
+        "vol_percentile": 0.258,
+        "quality": 0.76,
+        "choppiness": 54.3,
+        "variance_ratio": 0.904,
         "confidence_mult": 1.0
       },
       "factors": [
         {
           "name": "trend",
-          "value": -0.4639,
+          "value": -0.5321,
           "weight": -0.295,
-          "detail": "EMA partiellement alignées · prix à -1.7 ATR de l'EMA 50 · pente -0.10 %/bougie (R²=0.78)",
-          "contribution": 0.1369
+          "detail": "EMA partiellement alignées · prix à -2.5 ATR de l'EMA 50 · pente -0.13 %/bougie (R²=0.76)",
+          "contribution": 0.157
         },
         {
           "name": "momentum",
-          "value": 0.0834,
+          "value": 0.003,
           "weight": 0.0,
-          "detail": "MACD hist z=+1.37 · RSI 40 · ROC(10) -0.1 %",
+          "detail": "MACD hist z=+1.42 · RSI 35 · ROC(10) -0.6 %",
           "contribution": 0.0
         },
         {
           "name": "mean_reversion",
-          "value": 0.493,
+          "value": 0.6998,
           "weight": 0.15,
-          "detail": "%B=0.22 · RSI 40 · écart VWAP -0.8 ATR",
-          "contribution": 0.074
+          "detail": "%B=-0.08 · RSI 35 · écart VWAP -1.2 ATR",
+          "contribution": 0.105
         },
         {
           "name": "volume",
-          "value": 0.2793,
+          "value": -0.1944,
           "weight": 0.0,
-          "detail": "volume z=-1.53 · variation 5 bougies -0.4 % · pente OBV +3.78",
-          "contribution": 0.0
+          "detail": "volume z=-0.62 · variation 5 bougies -1.8 % · pente OBV -1.17",
+          "contribution": -0.0
         },
         {
           "name": "breakout",
-          "value": -0.074,
+          "value": -0.1412,
           "weight": -0.165,
-          "detail": "dans le canal, position 38 % · compression Bollinger (percentile 6 %)",
-          "contribution": 0.0122
+          "detail": "dans le canal, position 26 %",
+          "contribution": 0.0233
         },
         {
           "name": "structure",
-          "value": -0.993,
+          "value": -0.9971,
           "weight": -0.29,
           "detail": "Supertrend baissier · sous le nuage Ichimoku",
-          "contribution": 0.288
+          "contribution": 0.2892
         },
         {
           "name": "sentiment",
@@ -2643,21 +2857,21 @@
           "contribution": 0.0
         }
       ],
-      "entry": 7.646,
-      "stop": 7.52005619,
-      "target": 7.89788762,
+      "entry": 56.83,
+      "stop": 55.6294118,
+      "target": 59.23117641,
       "rr": 2.0,
-      "atr": 0.06297191,
-      "atr_pct": 0.82,
+      "atr": 0.6002941,
+      "atr_pct": 1.06,
       "timeframe": "1h",
       "htf_alignment": "long",
-      "news_score": -0.284,
+      "news_score": -0.282,
       "news_count": 0,
-      "generated_at": "2026-12-22T05:20:54+00:00",
+      "generated_at": "2026-12-22T05:36:02+00:00",
       "bias": "long",
       "actionable": false,
       "win_prob": 0.339,
-      "expected_r": -0.044,
+      "expected_r": -0.031,
       "stop_basis": "plan fixe (2.0 ATR)",
       "target_basis": "plan fixe (2.0 R)",
       "stop_strength": 0.0,
@@ -2665,15 +2879,225 @@
       "plan_alternatives": [],
       "mouvement": {
         "disponible": true,
-        "var_1h": -0.16,
-        "var_24h": -2.3,
-        "var_7j": 12.1,
-        "amplitude_pct": 4.22,
-        "amplitude_ref_pct": 5.36,
-        "ampleur": 0.79,
-        "retention": 0.544,
-        "position_range": 0.251,
-        "volume_rel": 0.53,
+        "var_1h": -1.75,
+        "var_24h": -4.08,
+        "var_7j": 3.16,
+        "amplitude_pct": 5.68,
+        "amplitude_ref_pct": 6.07,
+        "ampleur": 0.94,
+        "retention": 0.719,
+        "position_range": 0.167,
+        "volume_rel": 0.78,
+        "etat": "baisse ordinaire",
+        "rendu": false
+      },
+      "warnings": []
+    },
+    {
+      "symbol": "SPX",
+      "label": "S&P 500",
+      "klass": "index",
+      "direction": "neutre",
+      "score": 55.43,
+      "raw_score": -49.53,
+      "price": 7349.16015625,
+      "regime": {
+        "name": "tendance_haussière",
+        "trend_strength": 1.0,
+        "hurst": 0.532,
+        "vol_percentile": 0.224,
+        "quality": 0.815,
+        "choppiness": 35.3,
+        "variance_ratio": 1.251,
+        "confidence_mult": 1.0
+      },
+      "factors": [
+        {
+          "name": "trend",
+          "value": 0.6092,
+          "weight": -0.295,
+          "detail": "EMA partiellement alignées · prix à +5.5 ATR de l'EMA 50 · pente +0.18 %/bougie (R²=0.82)",
+          "contribution": -0.1797
+        },
+        {
+          "name": "momentum",
+          "value": 0.2264,
+          "weight": 0.0,
+          "detail": "MACD hist z=-0.47 · RSI 76 · ROC(10) +0.8 %",
+          "contribution": 0.0
+        },
+        {
+          "name": "mean_reversion",
+          "value": -0.7686,
+          "weight": 0.15,
+          "detail": "%B=0.76 · RSI 76 · écart VWAP +3.0 ATR",
+          "contribution": -0.1153
+        },
+        {
+          "name": "volume",
+          "value": -0.322,
+          "weight": 0.0,
+          "detail": "volume z=-1.77 · variation 5 bougies +0.3 % · pente OBV -1.60",
+          "contribution": -0.0
+        },
+        {
+          "name": "breakout",
+          "value": 0.2574,
+          "weight": -0.165,
+          "detail": "dans le canal, position 93 %",
+          "contribution": -0.0425
+        },
+        {
+          "name": "structure",
+          "value": 0.4987,
+          "weight": -0.29,
+          "detail": "Supertrend haussier · au-dessus du nuage Ichimoku · divergence baissière : plus-haut du prix non confirmé",
+          "contribution": -0.1446
+        },
+        {
+          "name": "sentiment",
+          "value": -0.322,
+          "weight": 0.1,
+          "detail": "1 article(s), sentiment pondéré -0.32",
+          "contribution": -0.0322
+        }
+      ],
+      "entry": 7349.16015625,
+      "stop": 7410.82628737,
+      "target": 7225.82789401,
+      "rr": 2.0,
+      "atr": 28.0300596,
+      "atr_pct": 0.38,
+      "timeframe": "1h",
+      "htf_alignment": "short",
+      "news_score": -0.322,
+      "news_count": 1,
+      "generated_at": "2026-12-22T05:36:02+00:00",
+      "bias": "short",
+      "actionable": false,
+      "win_prob": 0.339,
+      "expected_r": -0.031,
+      "stop_basis": "plan fixe (2.2 ATR)",
+      "target_basis": "plan fixe (2.0 R)",
+      "stop_strength": 0.0,
+      "obstacle": 0.0,
+      "plan_alternatives": [],
+      "mouvement": {
+        "disponible": true,
+        "var_1h": 0.08,
+        "var_24h": 0.63,
+        "var_7j": 5.22,
+        "amplitude_pct": 0.68,
+        "amplitude_ref_pct": 2.91,
+        "ampleur": 0.23,
+        "retention": 0.931,
+        "position_range": 0.65,
+        "volume_rel": 0.22,
+        "etat": "journée calme",
+        "rendu": false
+      },
+      "warnings": []
+    },
+    {
+      "symbol": "ETH-USD",
+      "label": "Ethereum",
+      "klass": "crypto",
+      "direction": "neutre",
+      "score": 54.82,
+      "raw_score": 53.55,
+      "price": 1460.53,
+      "regime": {
+        "name": "tendance_baissière",
+        "trend_strength": 0.626,
+        "hurst": 0.611,
+        "vol_percentile": 0.403,
+        "quality": 0.695,
+        "choppiness": 49.6,
+        "variance_ratio": 0.89,
+        "confidence_mult": 1.0
+      },
+      "factors": [
+        {
+          "name": "trend",
+          "value": -0.5299,
+          "weight": -0.295,
+          "detail": "EMA partiellement alignées · prix à -2.7 ATR de l'EMA 50 · pente -0.12 %/bougie (R²=0.69)",
+          "contribution": 0.1563
+        },
+        {
+          "name": "momentum",
+          "value": -0.0061,
+          "weight": 0.0,
+          "detail": "MACD hist z=+1.62 · RSI 36 · ROC(10) -1.2 %",
+          "contribution": -0.0
+        },
+        {
+          "name": "mean_reversion",
+          "value": 0.7239,
+          "weight": 0.15,
+          "detail": "%B=-0.08 · RSI 36 · écart VWAP -1.5 ATR",
+          "contribution": 0.1086
+        },
+        {
+          "name": "volume",
+          "value": -0.3116,
+          "weight": 0.0,
+          "detail": "volume z=+1.12 · variation 5 bougies -1.6 % · pente OBV +0.15",
+          "contribution": -0.0
+        },
+        {
+          "name": "breakout",
+          "value": -0.2773,
+          "weight": -0.165,
+          "detail": "dans le canal, position 4 %",
+          "contribution": 0.0458
+        },
+        {
+          "name": "structure",
+          "value": -0.9975,
+          "weight": -0.29,
+          "detail": "Supertrend baissier · sous le nuage Ichimoku",
+          "contribution": 0.2893
+        },
+        {
+          "name": "sentiment",
+          "value": -0.338,
+          "weight": 0.1,
+          "detail": "4 article(s), sentiment pondéré -0.34",
+          "contribution": -0.0338
+        }
+      ],
+      "entry": 1460.53,
+      "stop": 1428.46255569,
+      "target": 1524.66488862,
+      "rr": 2.0,
+      "atr": 16.03372215,
+      "atr_pct": 1.1,
+      "timeframe": "1h",
+      "htf_alignment": "long",
+      "news_score": -0.338,
+      "news_count": 4,
+      "generated_at": "2026-12-22T05:36:02+00:00",
+      "bias": "long",
+      "actionable": false,
+      "win_prob": 0.338,
+      "expected_r": -0.032,
+      "stop_basis": "plan fixe (2.0 ATR)",
+      "target_basis": "plan fixe (2.0 R)",
+      "stop_strength": 0.0,
+      "obstacle": 0.0,
+      "plan_alternatives": [],
+      "mouvement": {
+        "disponible": true,
+        "var_1h": -2.07,
+        "var_24h": -3.54,
+        "var_7j": 6.21,
+        "amplitude_pct": 4.63,
+        "amplitude_ref_pct": 6.03,
+        "ampleur": 0.77,
+        "retention": 0.766,
+        "position_range": 0.032,
+        "volume_rel": 0.82,
         "etat": "baisse ordinaire",
         "rendu": false
       },
@@ -2756,9 +3180,9 @@
       "atr_pct": 0.47,
       "timeframe": "1h",
       "htf_alignment": "short",
-      "news_score": -0.243,
+      "news_score": -0.242,
       "news_count": 0,
-      "generated_at": "2026-12-22T05:20:54+00:00",
+      "generated_at": "2026-12-22T05:36:02+00:00",
       "bias": "short",
       "actionable": false,
       "win_prob": 0.337,
@@ -2779,6 +3203,111 @@
         "retention": 0.479,
         "position_range": 0.861,
         "volume_rel": 0.29,
+        "etat": "journée calme",
+        "rendu": false
+      },
+      "warnings": []
+    },
+    {
+      "symbol": "DOGE-USD",
+      "label": "Dogecoin",
+      "klass": "crypto",
+      "direction": "neutre",
+      "score": 54.21,
+      "raw_score": 52.95,
+      "price": 0.04702,
+      "regime": {
+        "name": "tendance_baissière",
+        "trend_strength": 0.557,
+        "hurst": 0.65,
+        "vol_percentile": 0.321,
+        "quality": 0.723,
+        "choppiness": 59.0,
+        "variance_ratio": 0.799,
+        "confidence_mult": 1.0
+      },
+      "factors": [
+        {
+          "name": "trend",
+          "value": -0.5183,
+          "weight": -0.295,
+          "detail": "EMA partiellement alignées · prix à -2.6 ATR de l'EMA 50 · pente -0.10 %/bougie (R²=0.72)",
+          "contribution": 0.1529
+        },
+        {
+          "name": "momentum",
+          "value": 0.0016,
+          "weight": 0.0,
+          "detail": "MACD hist z=+1.45 · RSI 37 · ROC(10) -1.0 %",
+          "contribution": 0.0
+        },
+        {
+          "name": "mean_reversion",
+          "value": 0.73,
+          "weight": 0.15,
+          "detail": "%B=-0.18 · RSI 37 · écart VWAP -1.5 ATR",
+          "contribution": 0.1095
+        },
+        {
+          "name": "volume",
+          "value": -0.4475,
+          "weight": 0.0,
+          "detail": "volume z=+0.26 · variation 5 bougies -1.0 % · pente OBV -2.90",
+          "contribution": -0.0
+        },
+        {
+          "name": "breakout",
+          "value": -0.2729,
+          "weight": -0.165,
+          "detail": "dans le canal, position 5 % · compression Bollinger (percentile 8 %)",
+          "contribution": 0.045
+        },
+        {
+          "name": "structure",
+          "value": -0.9982,
+          "weight": -0.29,
+          "detail": "Supertrend baissier · sous le nuage Ichimoku",
+          "contribution": 0.2895
+        },
+        {
+          "name": "sentiment",
+          "value": -0.387,
+          "weight": 0.1,
+          "detail": "1 article(s), sentiment pondéré -0.39",
+          "contribution": -0.0387
+        }
+      ],
+      "entry": 0.04702,
+      "stop": 0.04610312,
+      "target": 0.04885377,
+      "rr": 2.0,
+      "atr": 0.00045844,
+      "atr_pct": 0.97,
+      "timeframe": "1h",
+      "htf_alignment": "long",
+      "news_score": -0.387,
+      "news_count": 1,
+      "generated_at": "2026-12-22T05:36:02+00:00",
+      "bias": "long",
+      "actionable": false,
+      "win_prob": 0.337,
+      "expected_r": -0.27,
+      "stop_basis": "plan fixe (2.0 ATR)",
+      "target_basis": "plan fixe (2.0 R)",
+      "stop_strength": 0.0,
+      "obstacle": 0.0,
+      "plan_alternatives": [],
+      "mouvement": {
+        "disponible": true,
+        "var_1h": -1.94,
+        "var_24h": -2.91,
+        "var_7j": 4.77,
+        "amplitude_pct": 3.76,
+        "amplitude_ref_pct": 5.51,
+        "ampleur": 0.68,
+        "retention": 0.773,
+        "position_range": 0.034,
+        "volume_rel": 0.66,
         "etat": "journée calme",
         "rendu": false
       },
@@ -2861,9 +3390,9 @@
       "atr_pct": 0.34,
       "timeframe": "1h",
       "htf_alignment": "short",
-      "news_score": -0.243,
+      "news_score": -0.242,
       "news_count": 0,
-      "generated_at": "2026-12-22T05:20:54+00:00",
+      "generated_at": "2026-12-22T05:36:02+00:00",
       "bias": "short",
       "actionable": false,
       "win_prob": 0.337,
@@ -2966,9 +3495,9 @@
       "atr_pct": 0.66,
       "timeframe": "1h",
       "htf_alignment": "short",
-      "news_score": -0.243,
+      "news_score": -0.242,
       "news_count": 0,
-      "generated_at": "2026-12-22T05:20:54+00:00",
+      "generated_at": "2026-12-22T05:36:02+00:00",
       "bias": "short",
       "actionable": false,
       "win_prob": 0.337,
@@ -2988,111 +3517,6 @@
         "ampleur": 0.26,
         "retention": 0.112,
         "position_range": 0.583,
-        "volume_rel": 0.22,
-        "etat": "journée calme",
-        "rendu": false
-      },
-      "warnings": []
-    },
-    {
-      "symbol": "SPX",
-      "label": "S&P 500",
-      "klass": "index",
-      "direction": "neutre",
-      "score": 52.66,
-      "raw_score": -46.92,
-      "price": 7349.16015625,
-      "regime": {
-        "name": "tendance_haussière",
-        "trend_strength": 1.0,
-        "hurst": 0.532,
-        "vol_percentile": 0.224,
-        "quality": 0.815,
-        "choppiness": 35.3,
-        "variance_ratio": 1.251,
-        "confidence_mult": 1.0
-      },
-      "factors": [
-        {
-          "name": "trend",
-          "value": 0.6092,
-          "weight": -0.295,
-          "detail": "EMA partiellement alignées · prix à +5.5 ATR de l'EMA 50 · pente +0.18 %/bougie (R²=0.82)",
-          "contribution": -0.1797
-        },
-        {
-          "name": "momentum",
-          "value": 0.2264,
-          "weight": 0.0,
-          "detail": "MACD hist z=-0.47 · RSI 76 · ROC(10) +0.8 %",
-          "contribution": 0.0
-        },
-        {
-          "name": "mean_reversion",
-          "value": -0.7686,
-          "weight": 0.15,
-          "detail": "%B=0.76 · RSI 76 · écart VWAP +3.0 ATR",
-          "contribution": -0.1153
-        },
-        {
-          "name": "volume",
-          "value": -0.322,
-          "weight": 0.0,
-          "detail": "volume z=-1.77 · variation 5 bougies +0.3 % · pente OBV -1.60",
-          "contribution": -0.0
-        },
-        {
-          "name": "breakout",
-          "value": 0.2574,
-          "weight": -0.165,
-          "detail": "dans le canal, position 93 %",
-          "contribution": -0.0425
-        },
-        {
-          "name": "structure",
-          "value": 0.4987,
-          "weight": -0.29,
-          "detail": "Supertrend haussier · au-dessus du nuage Ichimoku · divergence baissière : plus-haut du prix non confirmé",
-          "contribution": -0.1446
-        },
-        {
-          "name": "sentiment",
-          "value": 0.0,
-          "weight": 0.1,
-          "detail": "aucune actualité rattachée",
-          "contribution": 0.0
-        }
-      ],
-      "entry": 7349.16015625,
-      "stop": 7410.82628737,
-      "target": 7225.82789401,
-      "rr": 2.0,
-      "atr": 28.0300596,
-      "atr_pct": 0.38,
-      "timeframe": "1h",
-      "htf_alignment": "short",
-      "news_score": -0.324,
-      "news_count": 0,
-      "generated_at": "2026-12-22T05:20:54+00:00",
-      "bias": "short",
-      "actionable": false,
-      "win_prob": 0.336,
-      "expected_r": -0.039,
-      "stop_basis": "plan fixe (2.2 ATR)",
-      "target_basis": "plan fixe (2.0 R)",
-      "stop_strength": 0.0,
-      "obstacle": 0.0,
-      "plan_alternatives": [],
-      "mouvement": {
-        "disponible": true,
-        "var_1h": 0.08,
-        "var_24h": 0.63,
-        "var_7j": 5.22,
-        "amplitude_pct": 0.68,
-        "amplitude_ref_pct": 2.91,
-        "ampleur": 0.23,
-        "retention": 0.931,
-        "position_range": 0.65,
         "volume_rel": 0.22,
         "etat": "journée calme",
         "rendu": false
@@ -3176,9 +3600,9 @@
       "atr_pct": 1.07,
       "timeframe": "1h",
       "htf_alignment": "short",
-      "news_score": -0.243,
+      "news_score": -0.242,
       "news_count": 0,
-      "generated_at": "2026-12-22T05:20:54+00:00",
+      "generated_at": "2026-12-22T05:36:02+00:00",
       "bias": "short",
       "actionable": false,
       "win_prob": 0.333,
@@ -3281,9 +3705,9 @@
       "atr_pct": 0.71,
       "timeframe": "1h",
       "htf_alignment": "long",
-      "news_score": -0.243,
+      "news_score": -0.242,
       "news_count": 0,
-      "generated_at": "2026-12-22T05:20:54+00:00",
+      "generated_at": "2026-12-22T05:36:02+00:00",
       "bias": "long",
       "actionable": false,
       "win_prob": 0.333,
@@ -3310,65 +3734,65 @@
       "warnings": []
     },
     {
-      "symbol": "AVAX-USD",
-      "label": "Avalanche",
+      "symbol": "XRP-USD",
+      "label": "XRP",
       "klass": "crypto",
       "direction": "neutre",
-      "score": 43.47,
-      "raw_score": 44.3,
-      "price": 5.698,
+      "score": 45.14,
+      "raw_score": 63.42,
+      "price": 0.7408,
       "regime": {
-        "name": "range",
-        "trend_strength": 0.901,
-        "hurst": 0.59,
-        "vol_percentile": 0.008,
-        "quality": 0.891,
-        "choppiness": 62.2,
-        "variance_ratio": 0.871,
-        "confidence_mult": 0.95
+        "name": "tendance_baissière",
+        "trend_strength": 0.641,
+        "hurst": 0.602,
+        "vol_percentile": 0.374,
+        "quality": 0.834,
+        "choppiness": 57.3,
+        "variance_ratio": 0.682,
+        "confidence_mult": 1.0
       },
       "factors": [
         {
           "name": "trend",
-          "value": -0.5942,
+          "value": -0.7219,
           "weight": -0.295,
-          "detail": "EMA partiellement alignées · prix à -3.8 ATR de l'EMA 50 · pente -0.16 %/bougie (R²=0.89)",
-          "contribution": 0.1753
+          "detail": "EMA 20/50/200 alignées · prix à -3.6 ATR de l'EMA 50 · pente -0.13 %/bougie (R²=0.83)",
+          "contribution": 0.213
         },
         {
           "name": "momentum",
-          "value": 0.017,
+          "value": -0.0712,
           "weight": 0.0,
-          "detail": "MACD hist z=+1.91 · RSI 33 · ROC(10) -0.6 %",
-          "contribution": 0.0
+          "detail": "MACD hist z=+1.41 · RSI 31 · ROC(10) -1.3 %",
+          "contribution": -0.0
         },
         {
           "name": "mean_reversion",
-          "value": 0.6987,
+          "value": 0.816,
           "weight": 0.15,
-          "detail": "%B=0.09 · RSI 33 · écart VWAP -1.4 ATR",
-          "contribution": 0.1048
+          "detail": "%B=-0.25 · RSI 31 · écart VWAP -1.9 ATR",
+          "contribution": 0.1224
         },
         {
           "name": "volume",
-          "value": -0.3702,
+          "value": -0.4245,
           "weight": 0.0,
-          "detail": "volume z=-1.21 · variation 5 bougies -0.1 % · pente OBV -3.17",
+          "detail": "volume z=+1.32 · variation 5 bougies -1.6 % · pente OBV -2.47",
           "contribution": -0.0
         },
         {
           "name": "breakout",
-          "value": -0.2377,
+          "value": -0.5055,
           "weight": -0.165,
-          "detail": "dans le canal, position 10 % · compression Bollinger (percentile 4 %)",
-          "contribution": 0.0392
+          "detail": "cassure baissière du canal 20 (-0.4 ATR) · compression Bollinger (percentile 14 %)",
+          "contribution": 0.0834
         },
         {
           "name": "structure",
-          "value": -0.453,
+          "value": -0.9998,
           "weight": -0.29,
-          "detail": "Supertrend baissier · sous le nuage Ichimoku · divergence haussière : plus-bas du prix non confirmé",
-          "contribution": 0.1314
+          "detail": "Supertrend baissier · sous le nuage Ichimoku",
+          "contribution": 0.2899
         },
         {
           "name": "sentiment",
@@ -3378,21 +3802,21 @@
           "contribution": 0.0
         }
       ],
-      "entry": 5.698,
-      "stop": 5.6163677,
-      "target": 5.8612646,
+      "entry": 0.7408,
+      "stop": 0.72822542,
+      "target": 0.76594916,
       "rr": 2.0,
-      "atr": 0.04081615,
-      "atr_pct": 0.72,
+      "atr": 0.00628729,
+      "atr_pct": 0.85,
       "timeframe": "1h",
       "htf_alignment": "long",
-      "news_score": -0.284,
+      "news_score": -0.242,
       "news_count": 0,
-      "generated_at": "2026-12-22T05:20:54+00:00",
+      "generated_at": "2026-12-22T05:36:02+00:00",
       "bias": "long",
       "actionable": false,
       "win_prob": 0.333,
-      "expected_r": -0.07,
+      "expected_r": -0.324,
       "stop_basis": "plan fixe (2.0 ATR)",
       "target_basis": "plan fixe (2.0 R)",
       "stop_strength": 0.0,
@@ -3400,19 +3824,21 @@
       "plan_alternatives": [],
       "mouvement": {
         "disponible": true,
-        "var_1h": -0.23,
-        "var_24h": -4.24,
-        "var_7j": 3.73,
-        "amplitude_pct": 5.28,
-        "amplitude_ref_pct": 5.27,
-        "ampleur": 1.0,
-        "retention": 0.802,
-        "position_range": 0.053,
-        "volume_rel": 0.58,
+        "var_1h": -1.84,
+        "var_24h": -3.64,
+        "var_7j": 0.39,
+        "amplitude_pct": 4.36,
+        "amplitude_ref_pct": 5.05,
+        "ampleur": 0.86,
+        "retention": 0.835,
+        "position_range": 0.0,
+        "volume_rel": 0.75,
         "etat": "baisse ordinaire",
         "rendu": false
       },
-      "warnings": []
+      "warnings": [
+        "signal contraire à l'unité de temps supérieure (unité supérieure baissière (biais -1.00))"
+      ]
     },
     {
       "symbol": "XLC",
@@ -3491,9 +3917,9 @@
       "atr_pct": 0.49,
       "timeframe": "1h",
       "htf_alignment": "short",
-      "news_score": -0.243,
+      "news_score": -0.242,
       "news_count": 0,
-      "generated_at": "2026-12-22T05:20:54+00:00",
+      "generated_at": "2026-12-22T05:36:02+00:00",
       "bias": "short",
       "actionable": false,
       "win_prob": 0.333,
@@ -3526,61 +3952,61 @@
       "label": "Or / Dollar",
       "klass": "forex",
       "direction": "neutre",
-      "score": 41.93,
-      "raw_score": 59.63,
-      "price": 3616.5,
+      "score": 41.21,
+      "raw_score": 58.8,
+      "price": 3620.60009766,
       "regime": {
         "name": "tendance_baissière",
         "trend_strength": 0.591,
-        "hurst": 0.55,
-        "vol_percentile": 0.005,
-        "quality": 0.5,
+        "hurst": 0.551,
+        "vol_percentile": 0.0,
+        "quality": 0.498,
         "choppiness": 42.6,
-        "variance_ratio": 0.878,
-        "confidence_mult": 1.0
+        "variance_ratio": 0.884,
+        "confidence_mult": 0.999
       },
       "factors": [
         {
           "name": "trend",
-          "value": -0.6626,
+          "value": -0.657,
           "weight": -0.295,
-          "detail": "EMA 20/50/200 alignées · prix à -3.8 ATR de l'EMA 50 · pente -0.03 %/bougie (R²=0.50)",
-          "contribution": 0.1955
+          "detail": "EMA 20/50/200 alignées · prix à -3.5 ATR de l'EMA 50 · pente -0.03 %/bougie (R²=0.50)",
+          "contribution": 0.1938
         },
         {
           "name": "momentum",
-          "value": -0.404,
+          "value": -0.3579,
           "weight": 0.0,
-          "detail": "MACD hist z=-0.43 · RSI 28 · ROC(10) -0.8 %",
+          "detail": "MACD hist z=-0.28 · RSI 30 · ROC(10) -0.7 %",
           "contribution": -0.0
         },
         {
           "name": "mean_reversion",
-          "value": 0.8216,
+          "value": 0.7886,
           "weight": 0.15,
-          "detail": "%B=0.03 · RSI 28 · écart VWAP -2.6 ATR",
-          "contribution": 0.1232
+          "detail": "%B=0.07 · RSI 30 · écart VWAP -2.2 ATR",
+          "contribution": 0.1183
         },
         {
           "name": "volume",
-          "value": -0.2763,
+          "value": -0.278,
           "weight": 0.0,
-          "detail": "volume z=-1.22 · variation 5 bougies -0.5 % · pente OBV -1.45",
+          "detail": "volume z=-1.24 · variation 5 bougies -0.4 % · pente OBV -1.46",
           "contribution": -0.0
         },
         {
           "name": "breakout",
-          "value": -0.258,
+          "value": -0.2255,
           "weight": -0.165,
-          "detail": "dans le canal, position 7 %",
-          "contribution": 0.0426
+          "detail": "dans le canal, position 12 %",
+          "contribution": 0.0372
         },
         {
           "name": "structure",
-          "value": -0.9991,
+          "value": -0.9986,
           "weight": -0.29,
           "detail": "Supertrend baissier · sous le nuage Ichimoku",
-          "contribution": 0.2897
+          "contribution": 0.2896
         },
         {
           "name": "sentiment",
@@ -3590,17 +4016,17 @@
           "contribution": 0.0
         }
       ],
-      "entry": 3616.5,
-      "stop": 3594.90968076,
-      "target": 3659.68063847,
+      "entry": 3620.60009766,
+      "stop": 3599.02264812,
+      "target": 3663.75499673,
       "rr": 2.0,
-      "atr": 11.9946218,
+      "atr": 11.98747197,
       "atr_pct": 0.33,
       "timeframe": "1h",
       "htf_alignment": "long",
-      "news_score": 0.365,
+      "news_score": 0.362,
       "news_count": 0,
-      "generated_at": "2026-12-22T05:20:54+00:00",
+      "generated_at": "2026-12-22T05:36:02+00:00",
       "bias": "long",
       "actionable": false,
       "win_prob": 0.333,
@@ -3612,14 +4038,14 @@
       "plan_alternatives": [],
       "mouvement": {
         "disponible": true,
-        "var_1h": -0.53,
-        "var_24h": -1.62,
-        "var_7j": -2.72,
+        "var_1h": -0.42,
+        "var_24h": -1.51,
+        "var_7j": -2.61,
         "amplitude_pct": 1.83,
         "amplitude_ref_pct": 2.59,
         "ampleur": 0.71,
-        "retention": 0.884,
-        "position_range": 0.08,
+        "retention": 0.824,
+        "position_range": 0.142,
         "volume_rel": 0.57,
         "etat": "baisse ordinaire",
         "rendu": false
@@ -3705,9 +4131,9 @@
       "atr_pct": 0.68,
       "timeframe": "1h",
       "htf_alignment": "short",
-      "news_score": -0.243,
+      "news_score": -0.242,
       "news_count": 0,
-      "generated_at": "2026-12-22T05:20:54+00:00",
+      "generated_at": "2026-12-22T05:36:02+00:00",
       "bias": "short",
       "actionable": false,
       "win_prob": 0.333,
@@ -3812,9 +4238,9 @@
       "atr_pct": 0.85,
       "timeframe": "1h",
       "htf_alignment": "short",
-      "news_score": -0.243,
+      "news_score": -0.242,
       "news_count": 0,
-      "generated_at": "2026-12-22T05:20:54+00:00",
+      "generated_at": "2026-12-22T05:36:02+00:00",
       "bias": "short",
       "actionable": false,
       "win_prob": 0.333,
@@ -3841,321 +4267,6 @@
       "warnings": [
         "signal contraire à l'unité de temps supérieure (unité supérieure haussière (biais +1.00))"
       ]
-    },
-    {
-      "symbol": "ETH-USD",
-      "label": "Ethereum",
-      "klass": "crypto",
-      "direction": "neutre",
-      "score": 37.05,
-      "raw_score": 36.2,
-      "price": 1488.69,
-      "regime": {
-        "name": "tendance_baissière",
-        "trend_strength": 0.597,
-        "hurst": 0.611,
-        "vol_percentile": 0.161,
-        "quality": 0.664,
-        "choppiness": 44.1,
-        "variance_ratio": 0.93,
-        "confidence_mult": 0.892
-      },
-      "factors": [
-        {
-          "name": "trend",
-          "value": -0.4083,
-          "weight": -0.295,
-          "detail": "EMA partiellement alignées · prix à -1.2 ATR de l'EMA 50 · pente -0.11 %/bougie (R²=0.66)",
-          "contribution": 0.1204
-        },
-        {
-          "name": "momentum",
-          "value": 0.2726,
-          "weight": 0.0,
-          "detail": "MACD hist z=+2.31 · RSI 46 · ROC(10) +0.7 %",
-          "contribution": 0.0
-        },
-        {
-          "name": "mean_reversion",
-          "value": -0.0353,
-          "weight": 0.15,
-          "detail": "%B=0.56 · RSI 46 · écart VWAP +0.2 ATR",
-          "contribution": -0.0053
-        },
-        {
-          "name": "volume",
-          "value": 0.0064,
-          "weight": 0.0,
-          "detail": "volume z=-0.77 · variation 5 bougies +0.2 % · pente OBV +0.18",
-          "contribution": 0.0
-        },
-        {
-          "name": "breakout",
-          "value": 0.0211,
-          "weight": -0.165,
-          "detail": "dans le canal, position 54 %",
-          "contribution": -0.0035
-        },
-        {
-          "name": "structure",
-          "value": -0.9847,
-          "weight": -0.29,
-          "detail": "Supertrend baissier · sous le nuage Ichimoku",
-          "contribution": 0.2856
-        },
-        {
-          "name": "sentiment",
-          "value": -0.381,
-          "weight": 0.1,
-          "detail": "3 article(s), sentiment pondéré -0.38",
-          "contribution": -0.0381
-        }
-      ],
-      "entry": 1488.69,
-      "stop": 1460.63684141,
-      "target": 1544.79631719,
-      "rr": 2.0,
-      "atr": 14.0265793,
-      "atr_pct": 0.94,
-      "timeframe": "1h",
-      "htf_alignment": "long",
-      "news_score": -0.381,
-      "news_count": 3,
-      "generated_at": "2026-12-22T05:20:54+00:00",
-      "bias": "long",
-      "actionable": false,
-      "win_prob": 0.333,
-      "expected_r": -0.053,
-      "stop_basis": "plan fixe (2.0 ATR)",
-      "target_basis": "plan fixe (2.0 R)",
-      "stop_strength": 0.0,
-      "obstacle": 0.0,
-      "plan_alternatives": [],
-      "mouvement": {
-        "disponible": true,
-        "var_1h": -0.18,
-        "var_24h": -1.68,
-        "var_7j": 8.26,
-        "amplitude_pct": 4.54,
-        "amplitude_ref_pct": 6.03,
-        "ampleur": 0.75,
-        "retention": 0.371,
-        "position_range": 0.448,
-        "volume_rel": 0.79,
-        "etat": "baisse ordinaire",
-        "rendu": false
-      },
-      "warnings": []
-    },
-    {
-      "symbol": "SOL-USD",
-      "label": "Solana",
-      "klass": "crypto",
-      "direction": "neutre",
-      "score": 36.91,
-      "raw_score": 39.13,
-      "price": 57.72,
-      "regime": {
-        "name": "tendance_baissière",
-        "trend_strength": 0.687,
-        "hurst": 0.625,
-        "vol_percentile": 0.118,
-        "quality": 0.736,
-        "choppiness": 50.1,
-        "variance_ratio": 0.939,
-        "confidence_mult": 0.91
-      },
-      "factors": [
-        {
-          "name": "trend",
-          "value": -0.4259,
-          "weight": -0.295,
-          "detail": "EMA partiellement alignées · prix à -1.2 ATR de l'EMA 50 · pente -0.13 %/bougie (R²=0.74)",
-          "contribution": 0.1256
-        },
-        {
-          "name": "momentum",
-          "value": 0.2511,
-          "weight": 0.0,
-          "detail": "MACD hist z=+2.00 · RSI 45 · ROC(10) +0.9 %",
-          "contribution": 0.0
-        },
-        {
-          "name": "mean_reversion",
-          "value": -0.0034,
-          "weight": 0.15,
-          "detail": "%B=0.53 · RSI 45 · écart VWAP +0.2 ATR",
-          "contribution": -0.0005
-        },
-        {
-          "name": "volume",
-          "value": -0.1887,
-          "weight": 0.0,
-          "detail": "volume z=-1.76 · variation 5 bougies -0.2 % · pente OBV -1.15",
-          "contribution": -0.0
-        },
-        {
-          "name": "breakout",
-          "value": 0.1206,
-          "weight": -0.165,
-          "detail": "dans le canal, position 70 % · compression Bollinger (percentile 14 %)",
-          "contribution": -0.0199
-        },
-        {
-          "name": "structure",
-          "value": -0.9868,
-          "weight": -0.29,
-          "detail": "Supertrend baissier · sous le nuage Ichimoku",
-          "contribution": 0.2862
-        },
-        {
-          "name": "sentiment",
-          "value": 0.0,
-          "weight": 0.1,
-          "detail": "aucune actualité rattachée",
-          "contribution": 0.0
-        }
-      ],
-      "entry": 57.72,
-      "stop": 56.64655465,
-      "target": 59.86689069,
-      "rr": 2.0,
-      "atr": 0.53672267,
-      "atr_pct": 0.93,
-      "timeframe": "1h",
-      "htf_alignment": "long",
-      "news_score": -0.284,
-      "news_count": 0,
-      "generated_at": "2026-12-22T05:20:54+00:00",
-      "bias": "long",
-      "actionable": false,
-      "win_prob": 0.333,
-      "expected_r": -0.054,
-      "stop_basis": "plan fixe (2.0 ATR)",
-      "target_basis": "plan fixe (2.0 R)",
-      "stop_strength": 0.0,
-      "obstacle": 0.0,
-      "plan_alternatives": [],
-      "mouvement": {
-        "disponible": true,
-        "var_1h": -0.21,
-        "var_24h": -2.58,
-        "var_7j": 4.77,
-        "amplitude_pct": 5.6,
-        "amplitude_ref_pct": 6.07,
-        "ampleur": 0.92,
-        "retention": 0.461,
-        "position_range": 0.443,
-        "volume_rel": 0.76,
-        "etat": "baisse ordinaire",
-        "rendu": false
-      },
-      "warnings": []
-    },
-    {
-      "symbol": "DOGE-USD",
-      "label": "Dogecoin",
-      "klass": "crypto",
-      "direction": "neutre",
-      "score": 35.12,
-      "raw_score": 34.18,
-      "price": 0.04782,
-      "regime": {
-        "name": "tendance_baissière",
-        "trend_strength": 0.527,
-        "hurst": 0.65,
-        "vol_percentile": 0.108,
-        "quality": 0.689,
-        "choppiness": 53.5,
-        "variance_ratio": 0.841,
-        "confidence_mult": 1.0
-      },
-      "factors": [
-        {
-          "name": "trend",
-          "value": -0.3865,
-          "weight": -0.295,
-          "detail": "EMA partiellement alignées · prix à -1.0 ATR de l'EMA 50 · pente -0.10 %/bougie (R²=0.69)",
-          "contribution": 0.114
-        },
-        {
-          "name": "momentum",
-          "value": 0.2802,
-          "weight": 0.0,
-          "detail": "MACD hist z=+2.07 · RSI 47 · ROC(10) +0.7 %",
-          "contribution": 0.0
-        },
-        {
-          "name": "mean_reversion",
-          "value": -0.0694,
-          "weight": 0.15,
-          "detail": "%B=0.58 · RSI 47 · écart VWAP +0.2 ATR",
-          "contribution": -0.0104
-        },
-        {
-          "name": "volume",
-          "value": -0.3557,
-          "weight": 0.0,
-          "detail": "volume z=-1.89 · variation 5 bougies +0.7 % · pente OBV -2.80",
-          "contribution": -0.0
-        },
-        {
-          "name": "breakout",
-          "value": 0.088,
-          "weight": -0.165,
-          "detail": "dans le canal, position 65 % · compression Bollinger (percentile 4 %)",
-          "contribution": -0.0145
-        },
-        {
-          "name": "structure",
-          "value": -0.9901,
-          "weight": -0.29,
-          "detail": "Supertrend baissier · sous le nuage Ichimoku",
-          "contribution": 0.2871
-        },
-        {
-          "name": "sentiment",
-          "value": -0.39,
-          "weight": 0.1,
-          "detail": "1 article(s), sentiment pondéré -0.39",
-          "contribution": -0.039
-        }
-      ],
-      "entry": 0.04782,
-      "stop": 0.04702169,
-      "target": 0.04941663,
-      "rr": 2.0,
-      "atr": 0.00039916,
-      "atr_pct": 0.83,
-      "timeframe": "1h",
-      "htf_alignment": "long",
-      "news_score": -0.39,
-      "news_count": 1,
-      "generated_at": "2026-12-22T05:20:54+00:00",
-      "bias": "long",
-      "actionable": false,
-      "win_prob": 0.333,
-      "expected_r": -0.329,
-      "stop_basis": "plan fixe (2.0 ATR)",
-      "target_basis": "plan fixe (2.0 R)",
-      "stop_strength": 0.0,
-      "obstacle": 0.0,
-      "plan_alternatives": [],
-      "mouvement": {
-        "disponible": true,
-        "var_1h": -0.27,
-        "var_24h": -1.26,
-        "var_7j": 6.55,
-        "amplitude_pct": 3.7,
-        "amplitude_ref_pct": 5.51,
-        "ampleur": 0.67,
-        "retention": 0.34,
-        "position_range": 0.486,
-        "volume_rel": 0.64,
-        "etat": "journée calme",
-        "rendu": false
-      },
-      "warnings": []
     },
     {
       "symbol": "XLY",
@@ -4234,9 +4345,9 @@
       "atr_pct": 0.42,
       "timeframe": "1h",
       "htf_alignment": "short",
-      "news_score": -0.243,
+      "news_score": -0.242,
       "news_count": 0,
-      "generated_at": "2026-12-22T05:20:54+00:00",
+      "generated_at": "2026-12-22T05:36:02+00:00",
       "bias": "short",
       "actionable": false,
       "win_prob": 0.333,
@@ -4262,113 +4373,6 @@
       },
       "warnings": [
         "signal contraire à l'unité de temps supérieure (unité supérieure haussière (biais +1.00))"
-      ]
-    },
-    {
-      "symbol": "XRP-USD",
-      "label": "XRP",
-      "klass": "crypto",
-      "direction": "neutre",
-      "score": 33.5,
-      "raw_score": 49.01,
-      "price": 0.753,
-      "regime": {
-        "name": "tendance_baissière",
-        "trend_strength": 0.607,
-        "hurst": 0.602,
-        "vol_percentile": 0.113,
-        "quality": 0.813,
-        "choppiness": 57.7,
-        "variance_ratio": 0.72,
-        "confidence_mult": 1.0
-      },
-      "factors": [
-        {
-          "name": "trend",
-          "value": -0.6583,
-          "weight": -0.295,
-          "detail": "EMA 20/50/200 alignées · prix à -2.1 ATR de l'EMA 50 · pente -0.13 %/bougie (R²=0.81)",
-          "contribution": 0.1942
-        },
-        {
-          "name": "momentum",
-          "value": 0.1891,
-          "weight": 0.0,
-          "detail": "MACD hist z=+2.16 · RSI 42 · ROC(10) +0.4 %",
-          "contribution": 0.0
-        },
-        {
-          "name": "mean_reversion",
-          "value": 0.1335,
-          "weight": 0.15,
-          "detail": "%B=0.48 · RSI 42 · écart VWAP -0.0 ATR",
-          "contribution": 0.02
-        },
-        {
-          "name": "volume",
-          "value": -0.0978,
-          "weight": 0.0,
-          "detail": "volume z=-1.75 · variation 5 bougies +0.1 % · pente OBV -2.80",
-          "contribution": -0.0
-        },
-        {
-          "name": "breakout",
-          "value": -0.0235,
-          "weight": -0.165,
-          "detail": "dans le canal, position 46 % · compression Bollinger (percentile 3 %)",
-          "contribution": 0.0039
-        },
-        {
-          "name": "structure",
-          "value": -0.9987,
-          "weight": -0.29,
-          "detail": "Supertrend baissier · sous le nuage Ichimoku",
-          "contribution": 0.2896
-        },
-        {
-          "name": "sentiment",
-          "value": 0.0,
-          "weight": 0.1,
-          "detail": "aucune actualité rattachée",
-          "contribution": 0.0
-        }
-      ],
-      "entry": 0.753,
-      "stop": 0.74212542,
-      "target": 0.77474916,
-      "rr": 2.0,
-      "atr": 0.00543729,
-      "atr_pct": 0.72,
-      "timeframe": "1h",
-      "htf_alignment": "long",
-      "news_score": -0.243,
-      "news_count": 0,
-      "generated_at": "2026-12-22T05:20:54+00:00",
-      "bias": "long",
-      "actionable": false,
-      "win_prob": 0.333,
-      "expected_r": -0.381,
-      "stop_basis": "plan fixe (2.0 ATR)",
-      "target_basis": "plan fixe (2.0 R)",
-      "stop_strength": 0.0,
-      "obstacle": 0.0,
-      "plan_alternatives": [],
-      "mouvement": {
-        "disponible": true,
-        "var_1h": -0.23,
-        "var_24h": -2.06,
-        "var_7j": 2.05,
-        "amplitude_pct": 3.92,
-        "amplitude_ref_pct": 5.05,
-        "ampleur": 0.78,
-        "retention": 0.525,
-        "position_range": 0.319,
-        "volume_rel": 0.71,
-        "etat": "baisse ordinaire",
-        "rendu": false
-      },
-      "warnings": [
-        "signal contraire à l'unité de temps supérieure (unité supérieure baissière (biais -1.00))"
       ]
     },
     {
@@ -4448,9 +4452,9 @@
       "atr_pct": 0.41,
       "timeframe": "1h",
       "htf_alignment": "short",
-      "news_score": -0.243,
+      "news_score": -0.242,
       "news_count": 0,
-      "generated_at": "2026-12-22T05:20:54+00:00",
+      "generated_at": "2026-12-22T05:36:02+00:00",
       "bias": "short",
       "actionable": false,
       "win_prob": 0.333,
@@ -4555,9 +4559,9 @@
       "atr_pct": 0.46,
       "timeframe": "1h",
       "htf_alignment": "long",
-      "news_score": -0.243,
+      "news_score": -0.242,
       "news_count": 0,
-      "generated_at": "2026-12-22T05:20:54+00:00",
+      "generated_at": "2026-12-22T05:36:02+00:00",
       "bias": "long",
       "actionable": false,
       "win_prob": 0.333,
@@ -4588,40 +4592,40 @@
       "label": "Livre / Dollar",
       "klass": "forex",
       "direction": "neutre",
-      "score": 25.77,
-      "raw_score": 48.5,
-      "price": 1.27594972,
+      "score": 20.86,
+      "raw_score": 40.37,
+      "price": 1.27653599,
       "regime": {
         "name": "range",
-        "trend_strength": 0.199,
-        "hurst": 0.6,
-        "vol_percentile": 0.455,
-        "quality": 0.172,
-        "choppiness": 46.7,
-        "variance_ratio": 0.724,
-        "confidence_mult": 0.766
+        "trend_strength": 0.198,
+        "hurst": 0.599,
+        "vol_percentile": 0.482,
+        "quality": 0.15,
+        "choppiness": 47.9,
+        "variance_ratio": 0.726,
+        "confidence_mult": 0.761
       },
       "factors": [
         {
           "name": "trend",
-          "value": -0.5625,
+          "value": -0.5049,
           "weight": -0.295,
-          "detail": "EMA 20/50/200 alignées · prix à -1.7 ATR de l'EMA 50 · pente -0.00 %/bougie (R²=0.17)",
-          "contribution": 0.1659
+          "detail": "EMA 20/50/200 alignées · prix à -1.1 ATR de l'EMA 50 · pente -0.00 %/bougie (R²=0.15)",
+          "contribution": 0.1489
         },
         {
           "name": "momentum",
-          "value": -0.3277,
+          "value": -0.2276,
           "weight": 0.0,
-          "detail": "MACD hist z=-0.91 · RSI 41 · ROC(10) -0.1 %",
+          "detail": "MACD hist z=-0.66 · RSI 45 · ROC(10) -0.1 %",
           "contribution": -0.0
         },
         {
           "name": "mean_reversion",
-          "value": 0.4904,
+          "value": 0.336,
           "weight": 0.15,
-          "detail": "%B=0.20 · RSI 41",
-          "contribution": 0.0736
+          "detail": "%B=0.30 · RSI 45",
+          "contribution": 0.0504
         },
         {
           "name": "volume",
@@ -4632,17 +4636,17 @@
         },
         {
           "name": "breakout",
-          "value": -0.2096,
+          "value": -0.1403,
           "weight": -0.165,
-          "detail": "dans le canal, position 15 %",
-          "contribution": 0.0346
+          "detail": "dans le canal, position 27 %",
+          "contribution": 0.0231
         },
         {
           "name": "structure",
-          "value": -0.7839,
+          "value": -0.6305,
           "weight": -0.29,
           "detail": "Supertrend baissier · sous le nuage Ichimoku",
-          "contribution": 0.2273
+          "contribution": 0.1828
         },
         {
           "name": "sentiment",
@@ -4652,21 +4656,21 @@
           "contribution": 0.0
         }
       ],
-      "entry": 1.27594972,
-      "stop": 1.27405059,
-      "target": 1.27974798,
+      "entry": 1.27653599,
+      "stop": 1.27458885,
+      "target": 1.28043027,
       "rr": 2.0,
-      "atr": 0.00105507,
+      "atr": 0.00108175,
       "atr_pct": 0.08,
       "timeframe": "1h",
       "htf_alignment": "long",
-      "news_score": -0.142,
+      "news_score": -0.141,
       "news_count": 0,
-      "generated_at": "2026-12-22T05:20:54+00:00",
+      "generated_at": "2026-12-22T05:36:02+00:00",
       "bias": "long",
       "actionable": false,
       "win_prob": 0.333,
-      "expected_r": -0.168,
+      "expected_r": -0.164,
       "stop_basis": "plan fixe (1.8 ATR)",
       "target_basis": "plan fixe (2.0 R)",
       "stop_strength": 0.0,
@@ -4674,14 +4678,14 @@
       "plan_alternatives": [],
       "mouvement": {
         "disponible": true,
-        "var_1h": -0.01,
-        "var_24h": -0.15,
-        "var_7j": -0.69,
+        "var_1h": 0.03,
+        "var_24h": -0.11,
+        "var_7j": -0.64,
         "amplitude_pct": 0.4,
         "amplitude_ref_pct": 0.58,
         "ampleur": 0.68,
-        "retention": 0.388,
-        "position_range": 0.151,
+        "retention": 0.273,
+        "position_range": 0.266,
         "volume_rel": 0.0,
         "etat": "journée calme",
         "rendu": false
@@ -4691,65 +4695,172 @@
       ]
     },
     {
-      "symbol": "USDJPY",
-      "label": "Dollar / Yen",
-      "klass": "forex",
+      "symbol": "BTC-USD",
+      "label": "Bitcoin",
+      "klass": "crypto",
       "direction": "neutre",
-      "score": 17.35,
-      "raw_score": -35.65,
-      "price": 161.66700745,
+      "score": 16.43,
+      "raw_score": 24.97,
+      "price": 44874.14,
       "regime": {
-        "name": "range",
-        "trend_strength": 0.198,
-        "hurst": 0.54,
-        "vol_percentile": 0.024,
-        "quality": 0.003,
-        "choppiness": 69.1,
-        "variance_ratio": 0.79,
-        "confidence_mult": 0.723
+        "name": "tendance_baissière",
+        "trend_strength": 0.588,
+        "hurst": 0.576,
+        "vol_percentile": 0.274,
+        "quality": 0.655,
+        "choppiness": 49.8,
+        "variance_ratio": 0.722,
+        "confidence_mult": 1.0
       },
       "factors": [
         {
           "name": "trend",
-          "value": 0.3397,
+          "value": -0.6182,
           "weight": -0.295,
-          "detail": "EMA 20/50/200 alignées · prix à +0.0 ATR de l'EMA 50 · pente -0.00 %/bougie (R²=0.00)",
-          "contribution": -0.1002
+          "detail": "EMA 20/50/200 alignées · prix à -1.8 ATR de l'EMA 50 · pente -0.10 %/bougie (R²=0.66)",
+          "contribution": 0.1824
         },
         {
           "name": "momentum",
-          "value": -0.0863,
+          "value": 0.1692,
           "weight": 0.0,
-          "detail": "MACD hist z=-0.38 · RSI 50 · ROC(10) -0.0 %",
-          "contribution": -0.0
-        },
-        {
-          "name": "mean_reversion",
-          "value": 0.0266,
-          "weight": 0.15,
-          "detail": "%B=0.48 · RSI 50",
-          "contribution": 0.004
-        },
-        {
-          "name": "volume",
-          "value": 0.0,
-          "weight": 0.0,
-          "detail": "volume non disponible sur cette source",
+          "detail": "MACD hist z=+2.17 · RSI 41 · ROC(10) +0.1 %",
           "contribution": 0.0
         },
         {
+          "name": "mean_reversion",
+          "value": 0.4142,
+          "weight": 0.15,
+          "detail": "%B=0.28 · RSI 41 · écart VWAP -0.6 ATR",
+          "contribution": 0.0621
+        },
+        {
+          "name": "volume",
+          "value": -0.0415,
+          "weight": 0.0,
+          "detail": "volume z=+0.12 · variation 5 bougies -0.3 % · pente OBV -0.12",
+          "contribution": -0.0
+        },
+        {
           "name": "breakout",
-          "value": 0.0924,
+          "value": -0.1318,
           "weight": -0.165,
-          "detail": "dans le canal, position 65 % · compression Bollinger (percentile 2 %)",
-          "contribution": -0.0152
+          "detail": "dans le canal, position 28 %",
+          "contribution": 0.0217
         },
         {
           "name": "structure",
-          "value": 0.8333,
+          "value": 0.0076,
           "weight": -0.29,
-          "detail": "Supertrend haussier · au-dessus du nuage Ichimoku",
-          "contribution": -0.2417
+          "detail": "Supertrend haussier · sous le nuage Ichimoku",
+          "contribution": -0.0022
+        },
+        {
+          "name": "sentiment",
+          "value": -0.225,
+          "weight": 0.1,
+          "detail": "11 article(s), sentiment pondéré -0.23",
+          "contribution": -0.0225
+        }
+      ],
+      "entry": 44874.14,
+      "stop": 44064.18716265,
+      "target": 46494.04567471,
+      "rr": 2.0,
+      "atr": 404.97641868,
+      "atr_pct": 0.9,
+      "timeframe": "1h",
+      "htf_alignment": "long",
+      "news_score": -0.225,
+      "news_count": 11,
+      "generated_at": "2026-12-22T05:36:02+00:00",
+      "bias": "long",
+      "actionable": false,
+      "win_prob": 0.333,
+      "expected_r": -0.055,
+      "stop_basis": "plan fixe (2.0 ATR)",
+      "target_basis": "plan fixe (2.0 R)",
+      "stop_strength": 0.0,
+      "obstacle": 0.0,
+      "plan_alternatives": [],
+      "mouvement": {
+        "disponible": true,
+        "var_1h": -1.64,
+        "var_24h": -1.96,
+        "var_7j": 0.93,
+        "amplitude_pct": 3.6,
+        "amplitude_ref_pct": 5.56,
+        "ampleur": 0.65,
+        "retention": 0.545,
+        "position_range": 0.251,
+        "volume_rel": 0.81,
+        "etat": "journée calme",
+        "rendu": false
+      },
+      "warnings": [
+        "signal contraire à l'unité de temps supérieure (unité supérieure baissière (biais -1.00))"
+      ]
+    },
+    {
+      "symbol": "BNB-USD",
+      "label": "BNB",
+      "klass": "crypto",
+      "direction": "neutre",
+      "score": 15.81,
+      "raw_score": 24.05,
+      "price": 438.0,
+      "regime": {
+        "name": "tendance_baissière",
+        "trend_strength": 0.572,
+        "hurst": 0.576,
+        "vol_percentile": 0.35,
+        "quality": 0.594,
+        "choppiness": 46.8,
+        "variance_ratio": 0.713,
+        "confidence_mult": 1.0
+      },
+      "factors": [
+        {
+          "name": "trend",
+          "value": -0.4586,
+          "weight": -0.295,
+          "detail": "EMA partiellement alignées · prix à -1.9 ATR de l'EMA 50 · pente -0.07 %/bougie (R²=0.59)",
+          "contribution": 0.1353
+        },
+        {
+          "name": "momentum",
+          "value": 0.1275,
+          "weight": 0.0,
+          "detail": "MACD hist z=+1.90 · RSI 40 · ROC(10) -0.1 %",
+          "contribution": 0.0
+        },
+        {
+          "name": "mean_reversion",
+          "value": 0.4879,
+          "weight": 0.15,
+          "detail": "%B=0.22 · RSI 40 · écart VWAP -0.8 ATR",
+          "contribution": 0.0732
+        },
+        {
+          "name": "volume",
+          "value": -0.108,
+          "weight": 0.0,
+          "detail": "volume z=+0.33 · variation 5 bougies -0.7 % · pente OBV +0.03",
+          "contribution": -0.0
+        },
+        {
+          "name": "breakout",
+          "value": -0.163,
+          "weight": -0.165,
+          "detail": "dans le canal, position 23 %",
+          "contribution": 0.0269
+        },
+        {
+          "name": "structure",
+          "value": 0.0107,
+          "weight": -0.29,
+          "detail": "Supertrend haussier · sous le nuage Ichimoku",
+          "contribution": -0.0031
         },
         {
           "name": "sentiment",
@@ -4759,42 +4870,42 @@
           "contribution": 0.0
         }
       ],
-      "entry": 161.66700745,
-      "stop": 161.88667917,
-      "target": 161.22766399,
+      "entry": 438.0,
+      "stop": 431.34270487,
+      "target": 451.31459025,
       "rr": 2.0,
-      "atr": 0.12203985,
-      "atr_pct": 0.08,
+      "atr": 3.32864756,
+      "atr_pct": 0.76,
       "timeframe": "1h",
-      "htf_alignment": "short",
-      "news_score": -0.162,
+      "htf_alignment": "long",
+      "news_score": -0.242,
       "news_count": 0,
-      "generated_at": "2026-12-22T05:20:54+00:00",
-      "bias": "short",
+      "generated_at": "2026-12-22T05:36:02+00:00",
+      "bias": "long",
       "actionable": false,
       "win_prob": 0.333,
-      "expected_r": -0.184,
-      "stop_basis": "plan fixe (1.8 ATR)",
+      "expected_r": -0.066,
+      "stop_basis": "plan fixe (2.0 ATR)",
       "target_basis": "plan fixe (2.0 R)",
       "stop_strength": 0.0,
       "obstacle": 0.0,
       "plan_alternatives": [],
       "mouvement": {
         "disponible": true,
-        "var_1h": 0.03,
-        "var_24h": -0.09,
-        "var_7j": -0.09,
-        "amplitude_pct": 0.32,
-        "amplitude_ref_pct": 0.49,
-        "ampleur": 0.66,
-        "retention": 0.278,
-        "position_range": 0.49,
-        "volume_rel": 0.0,
-        "etat": "journée calme",
+        "var_1h": -1.46,
+        "var_24h": -1.73,
+        "var_7j": 2.97,
+        "amplitude_pct": 3.01,
+        "amplitude_ref_pct": 4.26,
+        "ampleur": 0.71,
+        "retention": 0.573,
+        "position_range": 0.22,
+        "volume_rel": 0.73,
+        "etat": "baisse ordinaire",
         "rendu": false
       },
       "warnings": [
-        "signal contraire à l'unité de temps supérieure (unité supérieure haussière (biais +1.00))"
+        "signal contraire à l'unité de temps supérieure (unité supérieure baissière (biais -1.00))"
       ]
     },
     {
@@ -4874,9 +4985,9 @@
       "atr_pct": 0.45,
       "timeframe": "1h",
       "htf_alignment": "long",
-      "news_score": -0.243,
+      "news_score": -0.242,
       "news_count": 0,
-      "generated_at": "2026-12-22T05:20:54+00:00",
+      "generated_at": "2026-12-22T05:36:02+00:00",
       "bias": "long",
       "actionable": false,
       "win_prob": 0.333,
@@ -4903,44 +5014,44 @@
       "warnings": []
     },
     {
-      "symbol": "EURUSD",
-      "label": "Euro / Dollar",
+      "symbol": "USDJPY",
+      "label": "Dollar / Yen",
       "klass": "forex",
       "direction": "neutre",
-      "score": 8.33,
-      "raw_score": 19.14,
-      "price": 1.06883287,
+      "score": 8.14,
+      "raw_score": -17.07,
+      "price": 161.56700134,
       "regime": {
         "name": "range",
-        "trend_strength": 0.256,
-        "hurst": 0.572,
-        "vol_percentile": 0.113,
-        "quality": 0.227,
-        "choppiness": 44.2,
-        "variance_ratio": 1.076,
-        "confidence_mult": 0.663
+        "trend_strength": 0.203,
+        "hurst": 0.539,
+        "vol_percentile": 0.024,
+        "quality": 0.021,
+        "choppiness": 69.8,
+        "variance_ratio": 0.799,
+        "confidence_mult": 0.728
       },
       "factors": [
         {
           "name": "trend",
-          "value": -0.5483,
+          "value": 0.2196,
           "weight": -0.295,
-          "detail": "EMA 20/50/200 alignées · prix à -1.5 ATR de l'EMA 50 · pente +0.00 %/bougie (R²=0.23)",
-          "contribution": 0.1617
+          "detail": "EMA 20/50/200 alignées · prix à -0.7 ATR de l'EMA 50 · pente -0.00 %/bougie (R²=0.02)",
+          "contribution": -0.0648
         },
         {
           "name": "momentum",
-          "value": -0.2702,
+          "value": -0.2383,
           "weight": 0.0,
-          "detail": "MACD hist z=-0.62 · RSI 42 · ROC(10) -0.1 %",
+          "detail": "MACD hist z=-0.65 · RSI 44 · ROC(10) -0.1 %",
           "contribution": -0.0
         },
         {
           "name": "mean_reversion",
-          "value": 0.5244,
+          "value": 0.4844,
           "weight": 0.15,
-          "detail": "%B=0.14 · RSI 42",
-          "contribution": 0.0787
+          "detail": "%B=0.12 · RSI 44",
+          "contribution": 0.0727
         },
         {
           "name": "volume",
@@ -4951,124 +5062,17 @@
         },
         {
           "name": "breakout",
-          "value": -0.2614,
+          "value": -0.0603,
           "weight": -0.165,
-          "detail": "dans le canal, position 6 %",
-          "contribution": 0.0431
+          "detail": "dans le canal, position 40 % · compression Bollinger (percentile 3 %)",
+          "contribution": 0.0099
         },
         {
           "name": "structure",
-          "value": 0.2806,
+          "value": 0.6244,
           "weight": -0.29,
-          "detail": "Supertrend haussier · sous le nuage Ichimoku",
-          "contribution": -0.0814
-        },
-        {
-          "name": "sentiment",
-          "value": -0.186,
-          "weight": 0.1,
-          "detail": "7 article(s), sentiment pondéré -0.19",
-          "contribution": -0.0186
-        }
-      ],
-      "entry": 1.06883287,
-      "stop": 1.06742298,
-      "target": 1.07165267,
-      "rr": 2.0,
-      "atr": 0.00078328,
-      "atr_pct": 0.07,
-      "timeframe": "1h",
-      "htf_alignment": "long",
-      "news_score": -0.186,
-      "news_count": 7,
-      "generated_at": "2026-12-22T05:20:54+00:00",
-      "bias": "long",
-      "actionable": false,
-      "win_prob": 0.333,
-      "expected_r": -0.19,
-      "stop_basis": "plan fixe (1.8 ATR)",
-      "target_basis": "plan fixe (2.0 R)",
-      "stop_strength": 0.0,
-      "obstacle": 0.0,
-      "plan_alternatives": [],
-      "mouvement": {
-        "disponible": true,
-        "var_1h": 0.0,
-        "var_24h": 0.0,
-        "var_7j": -0.48,
-        "amplitude_pct": 0.45,
-        "amplitude_ref_pct": 0.58,
-        "ampleur": 0.78,
-        "retention": 0.0,
-        "position_range": 0.309,
-        "volume_rel": 0.0,
-        "etat": "baisse ordinaire",
-        "rendu": false
-      },
-      "warnings": [
-        "signal contraire à l'unité de temps supérieure (unité supérieure baissière (biais -1.00))"
-      ]
-    },
-    {
-      "symbol": "DXY",
-      "label": "Dollar Index",
-      "klass": "index",
-      "direction": "neutre",
-      "score": 5.77,
-      "raw_score": 7.74,
-      "price": 106.26899719,
-      "regime": {
-        "name": "range",
-        "trend_strength": 0.227,
-        "hurst": 0.569,
-        "vol_percentile": 0.442,
-        "quality": 0.156,
-        "choppiness": 57.7,
-        "variance_ratio": 1.043,
-        "confidence_mult": 0.648
-      },
-      "factors": [
-        {
-          "name": "trend",
-          "value": -0.0596,
-          "weight": -0.295,
-          "detail": "EMA partiellement alignées · prix à +0.8 ATR de l'EMA 50 · pente -0.00 %/bougie (R²=0.16)",
-          "contribution": 0.0176
-        },
-        {
-          "name": "momentum",
-          "value": 0.2083,
-          "weight": 0.0,
-          "detail": "MACD hist z=+0.54 · RSI 55 · ROC(10) +0.1 %",
-          "contribution": 0.0
-        },
-        {
-          "name": "mean_reversion",
-          "value": -0.3838,
-          "weight": 0.15,
-          "detail": "%B=0.75 · RSI 55",
-          "contribution": -0.0576
-        },
-        {
-          "name": "volume",
-          "value": 0.0,
-          "weight": 0.0,
-          "detail": "volume non disponible sur cette source",
-          "contribution": 0.0
-        },
-        {
-          "name": "breakout",
-          "value": 0.0501,
-          "weight": -0.165,
-          "detail": "dans le canal, position 58 %",
-          "contribution": -0.0083
-        },
-        {
-          "name": "structure",
-          "value": -0.4196,
-          "weight": -0.29,
-          "detail": "Supertrend baissier · au-dessus du nuage Ichimoku",
-          "contribution": 0.1217
+          "detail": "Supertrend haussier · au-dessus du nuage Ichimoku",
+          "contribution": -0.1811
         },
         {
           "name": "sentiment",
@@ -5078,21 +5082,128 @@
           "contribution": 0.0
         }
       ],
-      "entry": 106.26899719,
-      "stop": 106.09489069,
-      "target": 106.6172102,
+      "entry": 161.56700134,
+      "stop": 161.79020775,
+      "target": 161.12058852,
       "rr": 2.0,
-      "atr": 0.07913932,
+      "atr": 0.12400356,
+      "atr_pct": 0.08,
+      "timeframe": "1h",
+      "htf_alignment": "short",
+      "news_score": -0.161,
+      "news_count": 0,
+      "generated_at": "2026-12-22T05:36:02+00:00",
+      "bias": "short",
+      "actionable": false,
+      "win_prob": 0.333,
+      "expected_r": -0.181,
+      "stop_basis": "plan fixe (1.8 ATR)",
+      "target_basis": "plan fixe (2.0 R)",
+      "stop_strength": 0.0,
+      "obstacle": 0.0,
+      "plan_alternatives": [],
+      "mouvement": {
+        "disponible": true,
+        "var_1h": -0.03,
+        "var_24h": -0.15,
+        "var_7j": -0.15,
+        "amplitude_pct": 0.32,
+        "amplitude_ref_pct": 0.49,
+        "ampleur": 0.66,
+        "retention": 0.469,
+        "position_range": 0.3,
+        "volume_rel": 0.0,
+        "etat": "journée calme",
+        "rendu": false
+      },
+      "warnings": [
+        "signal contraire à l'unité de temps supérieure (unité supérieure haussière (biais +1.00))"
+      ]
+    },
+    {
+      "symbol": "DXY",
+      "label": "Dollar Index",
+      "klass": "index",
+      "direction": "neutre",
+      "score": 5.22,
+      "raw_score": 7.01,
+      "price": 106.27200317,
+      "regime": {
+        "name": "range",
+        "trend_strength": 0.229,
+        "hurst": 0.569,
+        "vol_percentile": 0.466,
+        "quality": 0.154,
+        "choppiness": 57.0,
+        "variance_ratio": 1.041,
+        "confidence_mult": 0.647
+      },
+      "factors": [
+        {
+          "name": "trend",
+          "value": -0.0552,
+          "weight": -0.295,
+          "detail": "EMA partiellement alignées · prix à +0.8 ATR de l'EMA 50 · pente -0.00 %/bougie (R²=0.15)",
+          "contribution": 0.0163
+        },
+        {
+          "name": "momentum",
+          "value": 0.2136,
+          "weight": 0.0,
+          "detail": "MACD hist z=+0.55 · RSI 55 · ROC(10) +0.1 %",
+          "contribution": 0.0
+        },
+        {
+          "name": "mean_reversion",
+          "value": -0.3931,
+          "weight": 0.15,
+          "detail": "%B=0.76 · RSI 55",
+          "contribution": -0.059
+        },
+        {
+          "name": "volume",
+          "value": 0.0,
+          "weight": 0.0,
+          "detail": "volume non disponible sur cette source",
+          "contribution": 0.0
+        },
+        {
+          "name": "breakout",
+          "value": 0.0549,
+          "weight": -0.165,
+          "detail": "dans le canal, position 59 %",
+          "contribution": -0.0091
+        },
+        {
+          "name": "structure",
+          "value": -0.4077,
+          "weight": -0.29,
+          "detail": "Supertrend baissier · au-dessus du nuage Ichimoku",
+          "contribution": 0.1182
+        },
+        {
+          "name": "sentiment",
+          "value": 0.0,
+          "weight": 0.1,
+          "detail": "aucune actualité rattachée",
+          "contribution": 0.0
+        }
+      ],
+      "entry": 106.27200317,
+      "stop": 106.09716748,
+      "target": 106.62167457,
+      "rr": 2.0,
+      "atr": 0.07947077,
       "atr_pct": 0.07,
       "timeframe": "1h",
       "htf_alignment": "long",
-      "news_score": 0.203,
+      "news_score": 0.201,
       "news_count": 0,
-      "generated_at": "2026-12-22T05:20:54+00:00",
+      "generated_at": "2026-12-22T05:36:02+00:00",
       "bias": "long",
       "actionable": false,
       "win_prob": 0.333,
-      "expected_r": -0.244,
+      "expected_r": -0.243,
       "stop_basis": "plan fixe (2.2 ATR)",
       "target_basis": "plan fixe (2.0 R)",
       "stop_strength": 0.0,
@@ -5106,8 +5217,8 @@
         "amplitude_pct": 0.35,
         "amplitude_ref_pct": 0.55,
         "ampleur": 0.65,
-        "retention": 0.066,
-        "position_range": 0.584,
+        "retention": 0.058,
+        "position_range": 0.592,
         "volume_rel": 0.0,
         "etat": "journée calme",
         "rendu": false
@@ -5115,109 +5226,111 @@
       "warnings": []
     },
     {
-      "symbol": "BNB-USD",
-      "label": "BNB",
-      "klass": "crypto",
+      "symbol": "EURUSD",
+      "label": "Euro / Dollar",
+      "klass": "forex",
       "direction": "neutre",
-      "score": 4.23,
-      "raw_score": -3.67,
-      "price": 443.9,
+      "score": 4.75,
+      "raw_score": 10.9,
+      "price": 1.06917572,
       "regime": {
-        "name": "tendance_baissière",
-        "trend_strength": 0.537,
-        "hurst": 0.576,
-        "vol_percentile": 0.161,
-        "quality": 0.541,
-        "choppiness": 41.3,
-        "variance_ratio": 0.756,
-        "confidence_mult": 1.0
+        "name": "range",
+        "trend_strength": 0.252,
+        "hurst": 0.571,
+        "vol_percentile": 0.113,
+        "quality": 0.247,
+        "choppiness": 45.6,
+        "variance_ratio": 1.075,
+        "confidence_mult": 0.668
       },
       "factors": [
         {
           "name": "trend",
-          "value": -0.2462,
+          "value": -0.4991,
           "weight": -0.295,
-          "detail": "EMA partiellement alignées · prix à -0.2 ATR de l'EMA 50 · pente -0.07 %/bougie (R²=0.54)",
-          "contribution": 0.0726
+          "detail": "EMA 20/50/200 alignées · prix à -1.1 ATR de l'EMA 50 · pente +0.00 %/bougie (R²=0.25)",
+          "contribution": 0.1472
         },
         {
           "name": "momentum",
-          "value": 0.4074,
+          "value": -0.205,
           "weight": 0.0,
-          "detail": "MACD hist z=+2.58 · RSI 52 · ROC(10) +1.2 %",
-          "contribution": 0.0
+          "detail": "MACD hist z=-0.53 · RSI 45 · ROC(10) -0.1 %",
+          "contribution": -0.0
         },
         {
           "name": "mean_reversion",
-          "value": -0.4392,
+          "value": 0.416,
           "weight": 0.15,
-          "detail": "%B=0.79 · RSI 52 · écart VWAP +1.1 ATR",
-          "contribution": -0.0659
+          "detail": "%B=0.21 · RSI 45",
+          "contribution": 0.0624
         },
         {
           "name": "volume",
-          "value": 0.0005,
+          "value": 0.0,
           "weight": 0.0,
-          "detail": "volume z=-1.71 · variation 5 bougies +0.7 % · pente OBV +0.04",
+          "detail": "volume non disponible sur cette source",
           "contribution": 0.0
         },
         {
           "name": "breakout",
-          "value": 0.1157,
+          "value": -0.2035,
           "weight": -0.165,
-          "detail": "dans le canal, position 69 %",
-          "contribution": -0.0191
+          "detail": "dans le canal, position 16 %",
+          "contribution": 0.0336
         },
         {
           "name": "structure",
-          "value": 0.0775,
+          "value": 0.4139,
           "weight": -0.29,
           "detail": "Supertrend haussier · sous le nuage Ichimoku",
-          "contribution": -0.0225
+          "contribution": -0.12
         },
         {
           "name": "sentiment",
-          "value": 0.0,
+          "value": -0.195,
           "weight": 0.1,
-          "detail": "aucune actualité rattachée",
-          "contribution": 0.0
+          "detail": "6 article(s), sentiment pondéré -0.20",
+          "contribution": -0.0195
         }
       ],
-      "entry": 443.9,
-      "stop": 449.71443798,
-      "target": 432.27112403,
+      "entry": 1.06917572,
+      "stop": 1.06772384,
+      "target": 1.07207948,
       "rr": 2.0,
-      "atr": 2.90721899,
-      "atr_pct": 0.65,
+      "atr": 0.0008066,
+      "atr_pct": 0.08,
       "timeframe": "1h",
-      "htf_alignment": "short",
-      "news_score": -0.243,
-      "news_count": 0,
-      "generated_at": "2026-12-22T05:20:54+00:00",
-      "bias": "short",
+      "htf_alignment": "long",
+      "news_score": -0.195,
+      "news_count": 6,
+      "generated_at": "2026-12-22T05:36:02+00:00",
+      "bias": "long",
       "actionable": false,
       "win_prob": 0.333,
-      "expected_r": -0.076,
-      "stop_basis": "plan fixe (2.0 ATR)",
+      "expected_r": -0.184,
+      "stop_basis": "plan fixe (1.8 ATR)",
       "target_basis": "plan fixe (2.0 R)",
       "stop_strength": 0.0,
       "obstacle": 0.0,
       "plan_alternatives": [],
       "mouvement": {
         "disponible": true,
-        "var_1h": -0.13,
-        "var_24h": -0.4,
-        "var_7j": 4.36,
-        "amplitude_pct": 2.97,
-        "amplitude_ref_pct": 4.26,
-        "ampleur": 0.7,
-        "retention": 0.136,
-        "position_range": 0.667,
-        "volume_rel": 0.71,
-        "etat": "journée calme",
+        "var_1h": 0.03,
+        "var_24h": 0.03,
+        "var_7j": -0.45,
+        "amplitude_pct": 0.45,
+        "amplitude_ref_pct": 0.58,
+        "ampleur": 0.78,
+        "retention": 0.071,
+        "position_range": 0.38,
+        "volume_rel": 0.0,
+        "etat": "hausse ordinaire",
         "rendu": false
       },
-      "warnings": []
+      "warnings": [
+        "signal contraire à l'unité de temps supérieure (unité supérieure baissière (biais -1.00))"
+      ]
     },
     {
       "symbol": "XLV",
@@ -5296,9 +5409,9 @@
       "atr_pct": 0.41,
       "timeframe": "1h",
       "htf_alignment": "short",
-      "news_score": -0.243,
+      "news_score": -0.242,
       "news_count": 0,
-      "generated_at": "2026-12-22T05:20:54+00:00",
+      "generated_at": "2026-12-22T05:36:02+00:00",
       "bias": "short",
       "actionable": false,
       "win_prob": 0.333,
@@ -5403,9 +5516,9 @@
       "atr_pct": 0.45,
       "timeframe": "1h",
       "htf_alignment": "short",
-      "news_score": -0.243,
+      "news_score": -0.242,
       "news_count": 0,
-      "generated_at": "2026-12-22T05:20:54+00:00",
+      "generated_at": "2026-12-22T05:36:02+00:00",
       "bias": "short",
       "actionable": false,
       "win_prob": 0.333,
@@ -5430,118 +5543,13 @@
         "rendu": false
       },
       "warnings": []
-    },
-    {
-      "symbol": "BTC-USD",
-      "label": "Bitcoin",
-      "klass": "crypto",
-      "direction": "neutre",
-      "score": 0.35,
-      "raw_score": -0.31,
-      "price": 45527.51,
-      "regime": {
-        "name": "tendance_baissière",
-        "trend_strength": 0.566,
-        "hurst": 0.576,
-        "vol_percentile": 0.108,
-        "quality": 0.607,
-        "choppiness": 44.9,
-        "variance_ratio": 0.769,
-        "confidence_mult": 1.0
-      },
-      "factors": [
-        {
-          "name": "trend",
-          "value": -0.4262,
-          "weight": -0.295,
-          "detail": "EMA 20/50/200 alignées · prix à -0.3 ATR de l'EMA 50 · pente -0.09 %/bougie (R²=0.61)",
-          "contribution": 0.1257
-        },
-        {
-          "name": "momentum",
-          "value": 0.4431,
-          "weight": 0.0,
-          "detail": "MACD hist z=+2.77 · RSI 52 · ROC(10) +1.6 %",
-          "contribution": 0.0
-        },
-        {
-          "name": "mean_reversion",
-          "value": -0.4689,
-          "weight": 0.15,
-          "detail": "%B=0.84 · RSI 52 · écart VWAP +1.1 ATR",
-          "contribution": -0.0703
-        },
-        {
-          "name": "volume",
-          "value": -0.0011,
-          "weight": 0.0,
-          "detail": "volume z=-1.68 · variation 5 bougies +1.1 % · pente OBV -0.10",
-          "contribution": -0.0
-        },
-        {
-          "name": "breakout",
-          "value": 0.1387,
-          "weight": -0.165,
-          "detail": "dans le canal, position 73 %",
-          "contribution": -0.0229
-        },
-        {
-          "name": "structure",
-          "value": 0.0439,
-          "weight": -0.29,
-          "detail": "Supertrend haussier · sous le nuage Ichimoku",
-          "contribution": -0.0127
-        },
-        {
-          "name": "sentiment",
-          "value": -0.227,
-          "weight": 0.1,
-          "detail": "10 article(s), sentiment pondéré -0.23",
-          "contribution": -0.0227
-        }
-      ],
-      "entry": 45527.51,
-      "stop": 46244.37140878,
-      "target": 44093.78718244,
-      "rr": 2.0,
-      "atr": 358.43070439,
-      "atr_pct": 0.79,
-      "timeframe": "1h",
-      "htf_alignment": "short",
-      "news_score": -0.227,
-      "news_count": 10,
-      "generated_at": "2026-12-22T05:20:54+00:00",
-      "bias": "short",
-      "actionable": false,
-      "win_prob": 0.333,
-      "expected_r": -0.064,
-      "stop_basis": "plan fixe (2.0 ATR)",
-      "target_basis": "plan fixe (2.0 R)",
-      "stop_strength": 0.0,
-      "obstacle": 0.0,
-      "plan_alternatives": [],
-      "mouvement": {
-        "disponible": true,
-        "var_1h": -0.21,
-        "var_24h": -0.54,
-        "var_7j": 2.4,
-        "amplitude_pct": 3.55,
-        "amplitude_ref_pct": 5.56,
-        "ampleur": 0.64,
-        "retention": 0.151,
-        "position_range": 0.655,
-        "volume_rel": 0.78,
-        "etat": "journée calme",
-        "rendu": false
-      },
-      "warnings": []
     }
   ],
   "regimes": {
     "tendance_haussière": 18,
-    "tendance_baissière": 9,
-    "range": 6,
-    "chaotique": 3
+    "tendance_baissière": 10,
+    "chaotique": 3,
+    "range": 5
   },
   "memecoins": [],
   "meme_report": {
@@ -5552,50 +5560,50 @@
       {
         "symbol": "CBUCKS",
         "chain": "solana",
-        "liquidity_usd": 180003,
-        "volume_24h": 102406,
-        "age_hours": 1834.9,
-        "reason": "volume 24h 102,406$ < 250,000$ requis à 1835h d'âge"
+        "liquidity_usd": 180030,
+        "volume_24h": 91826,
+        "age_hours": 1835.1,
+        "reason": "volume 24h 91,826$ < 250,000$ requis à 1835h d'âge"
       },
       {
         "symbol": "BANTHROPIC",
         "chain": "solana",
-        "liquidity_usd": 79772,
-        "volume_24h": 3104377,
-        "age_hours": 30.1,
-        "reason": "liquidité 79,772$ < 90,000$ requis à 30h d'âge"
+        "liquidity_usd": 68710,
+        "volume_24h": 3123239,
+        "age_hours": 30.3,
+        "reason": "liquidité 68,710$ < 90,000$ requis à 30h d'âge"
+      },
+      {
+        "symbol": "SOLCASH",
+        "chain": "solana",
+        "liquidity_usd": 60815,
+        "volume_24h": 1724447,
+        "age_hours": 3.0,
+        "reason": "pool âgé de 3h, sous les 8h requises"
       },
       {
         "symbol": "GOOSE",
         "chain": "base",
-        "liquidity_usd": 59395,
-        "volume_24h": 1062689,
-        "age_hours": 5.2,
+        "liquidity_usd": 60176,
+        "volume_24h": 1073689,
+        "age_hours": 5.4,
         "reason": "pool âgé de 5h, sous les 8h requises"
       },
       {
         "symbol": "ZOGE",
         "chain": "solana",
-        "liquidity_usd": 56264,
-        "volume_24h": 68690,
-        "age_hours": 342.8,
-        "reason": "volume 24h 68,690$ < 250,000$ requis à 343h d'âge"
-      },
-      {
-        "symbol": "SOLCASH",
-        "chain": "solana",
-        "liquidity_usd": 53776,
-        "volume_24h": 1504535,
-        "age_hours": 2.8,
-        "reason": "pool âgé de 3h, sous les 8h requises"
+        "liquidity_usd": 55295,
+        "volume_24h": 68655,
+        "age_hours": 343.1,
+        "reason": "volume 24h 68,655$ < 250,000$ requis à 343h d'âge"
       },
       {
         "symbol": "ODALL",
         "chain": "solana",
-        "liquidity_usd": 53133,
-        "volume_24h": 99943,
-        "age_hours": 152.2,
-        "reason": "liquidité 53,133$ < 65,000$ requis à 152h d'âge"
+        "liquidity_usd": 51350,
+        "volume_24h": 102731,
+        "age_hours": 152.5,
+        "reason": "liquidité 51,350$ < 65,000$ requis à 152h d'âge"
       }
     ]
   },
@@ -5605,7 +5613,7 @@
       "source": "Al Jazeera",
       "url": "https://www.aljazeera.com/news/liveblog/2026/12/22/iran-war-live-irgc-claims-kuwait-attack-3-iranians-killed-in-iraq-strike?traffic_source=rss",
       "published": "2026-12-22T00:00:00+00:00",
-      "age_hours": 5.3,
+      "age_hours": 5.6,
       "sentiment": 0.0,
       "matched": [],
       "assets": [],
@@ -5624,7 +5632,7 @@
       "source": "TheBlock",
       "url": "https://www.theblock.co/news/regulation/2026-12-21-hong-kong-crypto-brokers-tighten-security-halt-withdrawals-following-string-hacks-456325",
       "published": "2026-12-21T16:30:54+00:00",
-      "age_hours": 12.8,
+      "age_hours": 13.1,
       "sentiment": -7.6,
       "matched": [
         "hack",
@@ -5641,7 +5649,7 @@
       "source": "Le Monde",
       "url": "https://www.lemonde.fr/international/live/2026/12/22/en-direct-guerre-en-ukraine-la-russie-prepare-de-nouvelles-frappes-de-missiles-contre-le-territoire-ukrainien-selon-volodymyr-zelensky_6823647_3210.html",
       "published": "2026-12-21T23:28:08+00:00",
-      "age_hours": 5.9,
+      "age_hours": 6.1,
       "sentiment": 0.0,
       "matched": [],
       "assets": [],
@@ -5659,7 +5667,7 @@
       "source": "France 24",
       "url": "https://www.france24.com/fr/vid%C3%A9o/20261221-barrot-dit-%C3%AAtre-entr%C3%A9-bri%C3%A8vement-%C3%A0-gaza-alors-que-les-frappes-isra%C3%A9liennes-se-poursuivent",
       "published": "2026-12-21T15:41:21+00:00",
-      "age_hours": 13.7,
+      "age_hours": 13.9,
       "sentiment": 0.0,
       "matched": [],
       "assets": [],
@@ -5676,7 +5684,7 @@
       "source": "NYT World",
       "url": "https://www.nytimes.com/video/world/asia/100000011295555/india-farmer-suicide-drought-el-nino.html",
       "published": "2026-12-22T05:00:03+00:00",
-      "age_hours": 0.3,
+      "age_hours": 0.6,
       "sentiment": 0.0,
       "matched": [],
       "assets": [],
@@ -5693,7 +5701,7 @@
       "source": "NYT World",
       "url": "https://www.nytimes.com/2026/12/21/world/middleeast/iraq-drone-strike.html",
       "published": "2026-12-22T03:32:58+00:00",
-      "age_hours": 1.8,
+      "age_hours": 2.1,
       "sentiment": -0.0,
       "matched": [],
       "assets": [],
@@ -5710,7 +5718,7 @@
       "source": "France 24",
       "url": "https://www.france24.com/fr/moyen-orient/20261222-en-direct-moyen-orient-liban-emmanuel-macron-beyrouth-joseph-aoun-israel-eisenkot-trump",
       "published": "2026-12-22T03:15:42+00:00",
-      "age_hours": 2.1,
+      "age_hours": 2.3,
       "sentiment": 0.0,
       "matched": [],
       "assets": [],
@@ -5727,7 +5735,7 @@
       "source": "Al Jazeera",
       "url": "https://www.aljazeera.com/video/newsfeed/2026/12/22/sirens-sound-as-kuwait-comes-under-iranian-attack?traffic_source=rss",
       "published": "2026-12-22T00:20:07+00:00",
-      "age_hours": 5.0,
+      "age_hours": 5.3,
       "sentiment": 0.0,
       "matched": [],
       "assets": [],
@@ -5744,7 +5752,7 @@
       "source": "Al Jazeera",
       "url": "https://www.aljazeera.com/news/2026/12/21/iraq-orders-probe-after-flagrant-violation-drone-strike-kills-four?traffic_source=rss",
       "published": "2026-12-21T23:35:31+00:00",
-      "age_hours": 5.8,
+      "age_hours": 6.0,
       "sentiment": -3.6,
       "matched": [
         "investigation",
@@ -5764,7 +5772,7 @@
       "source": "Guardian World",
       "url": "https://www.theguardian.com/business/2026/dec/21/eurostar-cyber-attack-customer-travel-details-rail-renfe",
       "published": "2026-12-21T08:31:35+00:00",
-      "age_hours": 20.8,
+      "age_hours": 21.1,
       "sentiment": -4.4,
       "matched": [
         "warns",
@@ -5785,7 +5793,7 @@
       "source": "Le Monde",
       "url": "https://www.lemonde.fr/international/article/2026/12/22/cuba-exsangue-economiquement-vit-sous-la-menace-d-une-intervention-militaire-americaine_6824405_3210.html",
       "published": "2026-12-22T05:00:09+00:00",
-      "age_hours": 0.3,
+      "age_hours": 0.6,
       "sentiment": 0.0,
       "matched": [],
       "assets": [],
@@ -5802,7 +5810,7 @@
       "source": "Guardian World",
       "url": "https://www.theguardian.com/world/2026/dec/21/us-cuba-threats-attack-trump",
       "published": "2026-12-21T10:00:31+00:00",
-      "age_hours": 19.3,
+      "age_hours": 19.6,
       "sentiment": 0.0,
       "matched": [],
       "assets": [],
@@ -5819,7 +5827,7 @@
       "source": "NYT Business",
       "url": "https://www.nytimes.com/2026/12/21/business/ford-lawsuit-two-deaths-carbon-monoxide.html",
       "published": "2026-12-21T20:21:18+00:00",
-      "age_hours": 9.0,
+      "age_hours": 9.2,
       "sentiment": -4.0,
       "matched": [
         "lawsuit",
@@ -5836,7 +5844,7 @@
       "source": "Cointelegraph",
       "url": "https://cointelegraph.com/markets/bitcoin-slips-46k-900m-weekly-etf-outflows?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
       "published": "2026-12-21T10:08:20+00:00",
-      "age_hours": 19.2,
+      "age_hours": 19.5,
       "sentiment": -4.0,
       "matched": [
         "outflows",
@@ -5856,7 +5864,7 @@
       "source": "Guardian World",
       "url": "https://www.theguardian.com/politics/2026/dec/21/cambridge-university-chancellor-chris-smith-step-back-official-duties",
       "published": "2026-12-21T20:00:57+00:00",
-      "age_hours": 9.3,
+      "age_hours": 9.6,
       "sentiment": -3.6,
       "matched": [
         "investigation"
@@ -5874,7 +5882,7 @@
       "source": "Guardian World",
       "url": "https://www.theguardian.com/business/2026/dec/21/eu-uk-suspend-tariffs-ev-exports-car-industry-brexit",
       "published": "2026-12-21T15:07:24+00:00",
-      "age_hours": 14.2,
+      "age_hours": 14.5,
       "sentiment": 0.0,
       "matched": [],
       "assets": [
@@ -5893,7 +5901,7 @@
       "source": "Guardian World",
       "url": "https://www.theguardian.com/world/2026/dec/21/israel-increases-protection-security-minister-yair-golan-violent-rightwing-protests",
       "published": "2026-12-21T16:50:44+00:00",
-      "age_hours": 12.5,
+      "age_hours": 12.8,
       "sentiment": -1.4,
       "matched": [
         "warns"
@@ -5912,7 +5920,7 @@
       "source": "France 24",
       "url": "https://www.france24.com/fr/france/20261221-march%C3%A9-de-no%C3%ABl-a-t-il-%C3%A9t%C3%A9-attaqu%C3%A9-france-manifestations-19-d%C3%A9cembre-intox",
       "published": "2026-12-21T19:34:22+00:00",
-      "age_hours": 9.8,
+      "age_hours": 10.0,
       "sentiment": 0.0,
       "matched": [],
       "assets": [
@@ -5931,7 +5939,7 @@
       "source": "Le Monde",
       "url": "https://www.lemonde.fr/idees/article/2026/12/22/garry-kasparov-marine-le-pen-et-jean-luc-melenchon-sont-les-deux-finalistes-favoris-de-poutine-pour-la-presidentielle-j-en-suis-convaincu_6824406_3232.html",
       "published": "2026-12-22T05:00:12+00:00",
-      "age_hours": 0.3,
+      "age_hours": 0.6,
       "sentiment": 0.0,
       "matched": [],
       "assets": [
@@ -5949,7 +5957,7 @@
       "source": "NYT World",
       "url": "https://www.nytimes.com/2026/12/21/world/asia/hallett-abend-nyt-china-reporting.html",
       "published": "2026-12-21T10:03:09+00:00",
-      "age_hours": 19.3,
+      "age_hours": 19.5,
       "sentiment": -0.0,
       "matched": [],
       "assets": [],
@@ -5965,7 +5973,7 @@
       "source": "TheBlock",
       "url": "https://www.theblock.co/news/defi/2026-12-20-attacker-mints-two-septillion-fake-doge-on-doge-gay-bridge-walks-off-with-5-million-456245",
       "published": "2026-12-20T21:13:10+00:00",
-      "age_hours": 32.1,
+      "age_hours": 32.4,
       "sentiment": -2.8,
       "matched": [
         "exploit"
@@ -5985,7 +5993,7 @@
       "source": "Al Jazeera",
       "url": "https://www.aljazeera.com/video/newsfeed/2026/12/22/six-storey-building-collapses-in-konya-turkiye?traffic_source=rss",
       "published": "2026-12-22T01:31:01+00:00",
-      "age_hours": 3.8,
+      "age_hours": 4.1,
       "sentiment": -2.6,
       "matched": [
         "collapse"
@@ -6001,7 +6009,7 @@
       "source": "France 24",
       "url": "https://www.france24.com/fr/asie-pacifique/20261222-kim-jong-un-promet-de-renforcer-les-forces-nucl%C3%A9aires-de-la-cor%C3%A9e-du-nord",
       "published": "2026-12-22T00:39:46+00:00",
-      "age_hours": 4.7,
+      "age_hours": 4.9,
       "sentiment": 0.0,
       "matched": [],
       "assets": [],
@@ -6017,7 +6025,7 @@
       "source": "Al Jazeera",
       "url": "https://www.aljazeera.com/news/2026/12/21/north-korea-adopts-new-measures-to-strengthen-nuclear-arsenal?traffic_source=rss",
       "published": "2026-12-21T23:43:42+00:00",
-      "age_hours": 5.6,
+      "age_hours": 5.9,
       "sentiment": 0.0,
       "matched": [],
       "assets": [],
@@ -6033,7 +6041,7 @@
       "source": "Le Monde",
       "url": "https://www.lemonde.fr/international/article/2026/12/21/jean-noel-barrot-effectue-une-entree-courte-mais-symbolique-dans-la-bande-de-gaza_6824127_3210.html",
       "published": "2026-12-21T18:50:03+00:00",
-      "age_hours": 10.5,
+      "age_hours": 10.8,
       "sentiment": 0.0,
       "matched": [],
       "assets": [],
@@ -6049,7 +6057,7 @@
       "source": "Cointelegraph",
       "url": "https://cointelegraph.com/markets/bitcoin-falls-toward-45k-as-iran-vows-to-break-us-naval-blockade?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
       "published": "2026-12-21T17:42:56+00:00",
-      "age_hours": 11.6,
+      "age_hours": 11.9,
       "sentiment": -2.2,
       "matched": [
         "rate hike"
@@ -6069,7 +6077,7 @@
       "source": "TheBlock",
       "url": "https://www.theblock.co/news/regulation/2026-12-21-doj-shuts-down-48-websites-allegedly-tied-to-crypto-ponzi-style-scheme-456459",
       "published": "2026-12-21T21:46:39+00:00",
-      "age_hours": 7.6,
+      "age_hours": 7.8,
       "sentiment": -2.5,
       "matched": [
         "scam"
@@ -6085,7 +6093,7 @@
       "source": "NYT World",
       "url": "https://www.nytimes.com/2026/12/22/world/middleeast/iran-ban-female-motorcyclists.html",
       "published": "2026-12-22T05:01:05+00:00",
-      "age_hours": 0.3,
+      "age_hours": 0.6,
       "sentiment": -2.4,
       "matched": [
         "ban"
@@ -6101,7 +6109,7 @@
       "source": "Guardian World",
       "url": "https://www.theguardian.com/australia-news/2026/dec/22/australia-weather-fire-ban-summer-heatwave-bushfires",
       "published": "2026-12-22T03:29:38+00:00",
-      "age_hours": 1.9,
+      "age_hours": 2.1,
       "sentiment": -2.4,
       "matched": [
         "ban"
@@ -6117,7 +6125,7 @@
       "source": "BBC Business",
       "url": "https://www.bbc.co.uk/news/articles/c6y88941pj2vo?at_medium=RSS&at_campaign=rss",
       "published": "2026-12-22T02:55:57+00:00",
-      "age_hours": 2.4,
+      "age_hours": 2.7,
       "sentiment": -2.4,
       "matched": [
         "ban"
@@ -6135,7 +6143,7 @@
       "source": "Al Jazeera",
       "url": "https://www.aljazeera.com/video/newsfeed/2026/12/21/iraq-condemns-drone-strike-amid-suspicion-of-assassination?traffic_source=rss",
       "published": "2026-12-21T23:38:01+00:00",
-      "age_hours": 5.7,
+      "age_hours": 6.0,
       "sentiment": 0.0,
       "matched": [],
       "assets": [],
@@ -6151,7 +6159,7 @@
       "source": "Cointelegraph",
       "url": "https://cointelegraph.com/news/us-congress-passes-bill-to-ban-prediction-market-bets-war-death?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
       "published": "2026-12-21T21:40:33+00:00",
-      "age_hours": 7.7,
+      "age_hours": 7.9,
       "sentiment": -2.4,
       "matched": [
         "ban"
@@ -6169,7 +6177,7 @@
       "source": "NYT World",
       "url": "https://www.nytimes.com/2026/12/21/world/cuba-us-fuel-openai.html",
       "published": "2026-12-21T21:01:43+00:00",
-      "age_hours": 8.3,
+      "age_hours": 8.6,
       "sentiment": 0.0,
       "matched": [],
       "assets": [],
@@ -6185,7 +6193,7 @@
       "source": "CoinDesk",
       "url": "https://www.coindesk.com/policy/2026/12/21/prediction-markets-get-first-u-s-policy-bill-from-congress-and-it-s-a-death-bet-ban",
       "published": "2026-12-21T20:52:58+00:00",
-      "age_hours": 8.5,
+      "age_hours": 8.7,
       "sentiment": -2.4,
       "matched": [
         "ban"
@@ -6201,7 +6209,7 @@
       "source": "Guardian World",
       "url": "https://www.theguardian.com/world/2026/dec/21/russia-suspends-rail-traffic-kerch-bridge-ukraine-strike",
       "published": "2026-12-21T13:49:18+00:00",
-      "age_hours": 15.5,
+      "age_hours": 15.8,
       "sentiment": 0.0,
       "matched": [],
       "assets": [],
@@ -6217,7 +6225,7 @@
       "source": "NYT World",
       "url": "https://www.nytimes.com/2026/12/20/world/middleeast/iran-grand-theft-auto-ban.html",
       "published": "2026-12-20T23:39:25+00:00",
-      "age_hours": 29.7,
+      "age_hours": 29.9,
       "sentiment": -2.4,
       "matched": [
         "ban"
@@ -6233,7 +6241,7 @@
       "source": "Guardian World",
       "url": "https://www.theguardian.com/us-news/2026/dec/20/new-york-trump-lawsuit-lake-ontario-america-rename-order",
       "published": "2026-12-20T23:07:02+00:00",
-      "age_hours": 30.2,
+      "age_hours": 30.5,
       "sentiment": -2.0,
       "matched": [
         "sued"
@@ -6251,7 +6259,7 @@
       "source": "Guardian World",
       "url": "https://www.theguardian.com/australia-news/2026/dec/22/one-nation-16m-war-chest-federal-election-report-ntwnfb",
       "published": "2026-12-22T04:54:35+00:00",
-      "age_hours": 0.4,
+      "age_hours": 0.7,
       "sentiment": 0.0,
       "matched": [],
       "assets": [],
@@ -6267,7 +6275,7 @@
       "source": "NYT World",
       "url": "https://www.nytimes.com/2026/12/21/world/middleeast/iran-war-military-budget-oil.html",
       "published": "2026-12-22T03:33:19+00:00",
-      "age_hours": 1.8,
+      "age_hours": 2.0,
       "sentiment": 0.0,
       "matched": [],
       "assets": [],
@@ -6283,7 +6291,7 @@
       "source": "MarketWatch",
       "url": "https://www.marketwatch.com/story/i-almost-blew-a-gasket-i-put-5-000-in-a-529-for-my-nephew-his-mother-then-adopted-a-1-000-dog-do-i-retaliate-c0cb96fb?mod=mw_rss_topstories",
       "published": "2026-12-21T23:45:00+00:00",
-      "age_hours": 5.6,
+      "age_hours": 5.9,
       "sentiment": 0.0,
       "matched": [],
       "assets": [],
@@ -6296,443 +6304,443 @@
     }
   ],
   "sentiment": {
-    "XAUUSD": {
-      "score": 0.365,
-      "raw": 0.0,
-      "macro": 0.0,
-      "count": 0,
-      "confidence": 0.0,
-      "recency": 0.0,
-      "geo": 0.365,
-      "haven_beta": 0.9,
-      "monetary": 0.0,
-      "monetary_beta": 1.0
-    },
-    "XLV": {
-      "score": -0.243,
-      "raw": 0.0,
-      "macro": 0.0,
-      "count": 0,
-      "confidence": 0.0,
-      "recency": 0.0,
-      "geo": -0.243,
-      "haven_beta": -0.6,
-      "monetary": 0.0,
-      "monetary_beta": 0.3
-    },
-    "NDX": {
-      "score": -0.365,
-      "raw": 0.0,
-      "macro": 0.0,
-      "count": 0,
-      "confidence": 0.0,
-      "recency": 0.0,
-      "geo": -0.365,
-      "haven_beta": -0.9,
-      "monetary": 0.0,
-      "monetary_beta": 0.85
-    },
-    "XLF": {
-      "score": -0.243,
-      "raw": 0.0,
-      "macro": 0.0,
-      "count": 0,
-      "confidence": 0.0,
-      "recency": 0.0,
-      "geo": -0.243,
-      "haven_beta": -0.6,
-      "monetary": 0.0,
-      "monetary_beta": 0.3
-    },
-    "NVDA": {
-      "score": -0.243,
-      "raw": 0.0,
-      "macro": 0.0,
-      "count": 0,
-      "confidence": 0.0,
-      "recency": 0.0,
-      "geo": -0.243,
-      "haven_beta": -0.6,
-      "monetary": 0.0,
-      "monetary_beta": 0.3
-    },
     "JPM": {
-      "score": -0.243,
+      "score": -0.242,
       "raw": 0.0,
       "macro": 0.0,
       "count": 0,
       "confidence": 0.0,
       "recency": 0.0,
-      "geo": -0.243,
+      "geo": -0.242,
       "haven_beta": -0.6,
       "monetary": 0.0,
       "monetary_beta": 0.3
     },
-    "XRP-USD": {
-      "score": -0.243,
+    "XOM": {
+      "score": -0.242,
       "raw": 0.0,
       "macro": 0.0,
       "count": 0,
       "confidence": 0.0,
       "recency": 0.0,
-      "geo": -0.243,
+      "geo": -0.242,
       "haven_beta": -0.6,
       "monetary": 0.0,
-      "monetary_beta": 0.5
+      "monetary_beta": 0.3
+    },
+    "ETH-USD": {
+      "score": -0.338,
+      "raw": -0.53,
+      "macro": 0.0,
+      "count": 4,
+      "confidence": 0.74,
+      "recency": 0.994,
+      "geo": -0.242,
+      "haven_beta": -0.6,
+      "monetary": 0.0,
+      "monetary_beta": 0.65
+    },
+    "LLY": {
+      "score": -0.242,
+      "raw": 0.0,
+      "macro": 0.0,
+      "count": 0,
+      "confidence": 0.0,
+      "recency": 0.0,
+      "geo": -0.242,
+      "haven_beta": -0.6,
+      "monetary": 0.0,
+      "monetary_beta": 0.3
     },
     "XLU": {
-      "score": -0.243,
+      "score": -0.242,
       "raw": 0.0,
       "macro": 0.0,
       "count": 0,
       "confidence": 0.0,
       "recency": 0.0,
-      "geo": -0.243,
+      "geo": -0.242,
       "haven_beta": -0.6,
       "monetary": 0.0,
       "monetary_beta": 0.3
     },
-    "XLY": {
-      "score": -0.243,
-      "raw": 0.0,
+    "EURUSD": {
+      "score": -0.195,
+      "raw": -0.38,
       "macro": 0.0,
-      "count": 0,
-      "confidence": 0.0,
-      "recency": 0.0,
-      "geo": -0.243,
-      "haven_beta": -0.6,
+      "count": 6,
+      "confidence": 0.81,
+      "recency": 0.966,
+      "geo": -0.121,
+      "haven_beta": -0.3,
       "monetary": 0.0,
-      "monetary_beta": 0.3
+      "monetary_beta": 0.55
     },
-    "XLE": {
-      "score": -0.243,
+    "LINK-USD": {
+      "score": -0.282,
       "raw": 0.0,
       "macro": 0.0,
       "count": 0,
       "confidence": 0.0,
       "recency": 0.0,
-      "geo": -0.243,
+      "geo": -0.282,
+      "haven_beta": -0.7,
+      "monetary": 0.0,
+      "monetary_beta": 0.55
+    },
+    "XLV": {
+      "score": -0.242,
+      "raw": 0.0,
+      "macro": 0.0,
+      "count": 0,
+      "confidence": 0.0,
+      "recency": 0.0,
+      "geo": -0.242,
       "haven_beta": -0.6,
       "monetary": 0.0,
       "monetary_beta": 0.3
     },
     "AMZN": {
-      "score": -0.243,
+      "score": -0.242,
       "raw": 0.0,
       "macro": 0.0,
       "count": 0,
       "confidence": 0.0,
       "recency": 0.0,
-      "geo": -0.243,
+      "geo": -0.242,
       "haven_beta": -0.6,
       "monetary": 0.0,
       "monetary_beta": 0.3
-    },
-    "XLB": {
-      "score": -0.243,
-      "raw": 0.0,
-      "macro": 0.0,
-      "count": 0,
-      "confidence": 0.0,
-      "recency": 0.0,
-      "geo": -0.243,
-      "haven_beta": -0.6,
-      "monetary": 0.0,
-      "monetary_beta": 0.3
-    },
-    "SOL-USD": {
-      "score": -0.284,
-      "raw": 0.0,
-      "macro": 0.0,
-      "count": 0,
-      "confidence": 0.0,
-      "recency": 0.0,
-      "geo": -0.284,
-      "haven_beta": -0.7,
-      "monetary": 0.0,
-      "monetary_beta": 0.6
     },
     "XLC": {
-      "score": -0.243,
+      "score": -0.242,
       "raw": 0.0,
       "macro": 0.0,
       "count": 0,
       "confidence": 0.0,
       "recency": 0.0,
-      "geo": -0.243,
+      "geo": -0.242,
+      "haven_beta": -0.6,
+      "monetary": 0.0,
+      "monetary_beta": 0.3
+    },
+    "XLY": {
+      "score": -0.242,
+      "raw": 0.0,
+      "macro": 0.0,
+      "count": 0,
+      "confidence": 0.0,
+      "recency": 0.0,
+      "geo": -0.242,
       "haven_beta": -0.6,
       "monetary": 0.0,
       "monetary_beta": 0.3
     },
     "TSLA": {
-      "score": -0.243,
+      "score": -0.242,
       "raw": 0.0,
       "macro": 0.0,
       "count": 0,
       "confidence": 0.0,
       "recency": 0.0,
-      "geo": -0.243,
+      "geo": -0.242,
       "haven_beta": -0.6,
       "monetary": 0.0,
       "monetary_beta": 0.3
-    },
-    "BNB-USD": {
-      "score": -0.243,
-      "raw": 0.0,
-      "macro": 0.0,
-      "count": 0,
-      "confidence": 0.0,
-      "recency": 0.0,
-      "geo": -0.243,
-      "haven_beta": -0.6,
-      "monetary": 0.0,
-      "monetary_beta": 0.5
-    },
-    "EURUSD": {
-      "score": -0.186,
-      "raw": -0.32,
-      "macro": 0.0,
-      "count": 7,
-      "confidence": 0.83,
-      "recency": 0.983,
-      "geo": -0.122,
-      "haven_beta": -0.3,
-      "monetary": 0.0,
-      "monetary_beta": 0.55
-    },
-    "AVAX-USD": {
-      "score": -0.284,
-      "raw": 0.0,
-      "macro": 0.0,
-      "count": 0,
-      "confidence": 0.0,
-      "recency": 0.0,
-      "geo": -0.284,
-      "haven_beta": -0.7,
-      "monetary": 0.0,
-      "monetary_beta": 0.6
     },
     "AAPL": {
-      "score": -0.243,
+      "score": -0.242,
       "raw": 0.0,
       "macro": 0.0,
       "count": 0,
       "confidence": 0.0,
       "recency": 0.0,
-      "geo": -0.243,
+      "geo": -0.242,
       "haven_beta": -0.6,
       "monetary": 0.0,
       "monetary_beta": 0.3
     },
-    "DOGE-USD": {
-      "score": -0.39,
-      "raw": -2.8,
+    "SPX": {
+      "score": -0.322,
+      "raw": 0.0,
       "macro": 0.0,
       "count": 1,
       "confidence": 0.42,
-      "recency": 0.157,
-      "geo": -0.345,
-      "haven_beta": -0.85,
-      "monetary": 0.0,
-      "monetary_beta": 0.6
-    },
-    "ETH-USD": {
-      "score": -0.381,
-      "raw": -0.84,
-      "macro": 0.0,
-      "count": 3,
-      "confidence": 0.68,
-      "recency": 0.966,
-      "geo": -0.243,
-      "haven_beta": -0.6,
-      "monetary": 0.0,
-      "monetary_beta": 0.65
-    },
-    "BTC-USD": {
-      "score": -0.227,
-      "raw": -0.02,
-      "macro": 0.0,
-      "count": 10,
-      "confidence": 0.88,
-      "recency": 0.966,
-      "geo": -0.223,
-      "haven_beta": -0.55,
-      "monetary": 0.0,
-      "monetary_beta": 0.7
-    },
-    "USDJPY": {
-      "score": -0.162,
-      "raw": 0.0,
-      "macro": 0.0,
-      "count": 0,
-      "confidence": 0.0,
-      "recency": 0.0,
-      "geo": -0.162,
-      "haven_beta": -0.4,
-      "monetary": -0.0,
-      "monetary_beta": -0.45
-    },
-    "XOM": {
-      "score": -0.243,
-      "raw": 0.0,
-      "macro": 0.0,
-      "count": 0,
-      "confidence": 0.0,
-      "recency": 0.0,
-      "geo": -0.243,
-      "haven_beta": -0.6,
-      "monetary": 0.0,
-      "monetary_beta": 0.3
-    },
-    "XLRE": {
-      "score": -0.243,
-      "raw": 0.0,
-      "macro": 0.0,
-      "count": 0,
-      "confidence": 0.0,
-      "recency": 0.0,
-      "geo": -0.243,
-      "haven_beta": -0.6,
-      "monetary": 0.0,
-      "monetary_beta": 0.3
-    },
-    "META": {
-      "score": -0.243,
-      "raw": 0.0,
-      "macro": 0.0,
-      "count": 0,
-      "confidence": 0.0,
-      "recency": 0.0,
-      "geo": -0.243,
-      "haven_beta": -0.6,
-      "monetary": 0.0,
-      "monetary_beta": 0.3
-    },
-    "GBPUSD": {
-      "score": -0.142,
-      "raw": 0.0,
-      "macro": 0.0,
-      "count": 0,
-      "confidence": 0.0,
-      "recency": 0.0,
-      "geo": -0.142,
-      "haven_beta": -0.35,
-      "monetary": 0.0,
-      "monetary_beta": 0.5
-    },
-    "MSFT": {
-      "score": -0.243,
-      "raw": 0.0,
-      "macro": 0.0,
-      "count": 0,
-      "confidence": 0.0,
-      "recency": 0.0,
-      "geo": -0.243,
-      "haven_beta": -0.6,
-      "monetary": 0.0,
-      "monetary_beta": 0.3
-    },
-    "XLI": {
-      "score": -0.243,
-      "raw": 0.0,
-      "macro": 0.0,
-      "count": 0,
-      "confidence": 0.0,
-      "recency": 0.0,
-      "geo": -0.243,
-      "haven_beta": -0.6,
-      "monetary": 0.0,
-      "monetary_beta": 0.3
-    },
-    "LLY": {
-      "score": -0.243,
-      "raw": 0.0,
-      "macro": 0.0,
-      "count": 0,
-      "confidence": 0.0,
-      "recency": 0.0,
-      "geo": -0.243,
-      "haven_beta": -0.6,
-      "monetary": 0.0,
-      "monetary_beta": 0.3
-    },
-    "LINK-USD": {
-      "score": -0.284,
-      "raw": 0.0,
-      "macro": 0.0,
-      "count": 0,
-      "confidence": 0.0,
-      "recency": 0.0,
-      "geo": -0.284,
-      "haven_beta": -0.7,
-      "monetary": 0.0,
-      "monetary_beta": 0.55
-    },
-    "SPX": {
-      "score": -0.324,
-      "raw": 0.0,
-      "macro": 0.0,
-      "count": 0,
-      "confidence": 0.0,
-      "recency": 0.0,
-      "geo": -0.324,
+      "recency": 0.989,
+      "geo": -0.322,
       "haven_beta": -0.8,
       "monetary": 0.0,
       "monetary_beta": 0.65
     },
-    "XLP": {
-      "score": -0.243,
+    "XLE": {
+      "score": -0.242,
       "raw": 0.0,
       "macro": 0.0,
       "count": 0,
       "confidence": 0.0,
       "recency": 0.0,
-      "geo": -0.243,
-      "haven_beta": -0.6,
-      "monetary": 0.0,
-      "monetary_beta": 0.3
-    },
-    "XLK": {
-      "score": -0.243,
-      "raw": 0.0,
-      "macro": 0.0,
-      "count": 0,
-      "confidence": 0.0,
-      "recency": 0.0,
-      "geo": -0.243,
-      "haven_beta": -0.6,
-      "monetary": 0.0,
-      "monetary_beta": 0.3
-    },
-    "GOOGL": {
-      "score": -0.243,
-      "raw": 0.0,
-      "macro": 0.0,
-      "count": 0,
-      "confidence": 0.0,
-      "recency": 0.0,
-      "geo": -0.243,
+      "geo": -0.242,
       "haven_beta": -0.6,
       "monetary": 0.0,
       "monetary_beta": 0.3
     },
     "DXY": {
-      "score": 0.203,
+      "score": 0.201,
       "raw": 0.0,
       "macro": 0.0,
       "count": 0,
       "confidence": 0.0,
       "recency": 0.0,
-      "geo": 0.203,
+      "geo": 0.201,
       "haven_beta": 0.5,
       "monetary": -0.0,
       "monetary_beta": -0.75
+    },
+    "XRP-USD": {
+      "score": -0.242,
+      "raw": 0.0,
+      "macro": 0.0,
+      "count": 0,
+      "confidence": 0.0,
+      "recency": 0.0,
+      "geo": -0.242,
+      "haven_beta": -0.6,
+      "monetary": 0.0,
+      "monetary_beta": 0.5
+    },
+    "XAUUSD": {
+      "score": 0.362,
+      "raw": 0.0,
+      "macro": 0.0,
+      "count": 0,
+      "confidence": 0.0,
+      "recency": 0.0,
+      "geo": 0.362,
+      "haven_beta": 0.9,
+      "monetary": 0.0,
+      "monetary_beta": 1.0
+    },
+    "XLB": {
+      "score": -0.242,
+      "raw": 0.0,
+      "macro": 0.0,
+      "count": 0,
+      "confidence": 0.0,
+      "recency": 0.0,
+      "geo": -0.242,
+      "haven_beta": -0.6,
+      "monetary": 0.0,
+      "monetary_beta": 0.3
+    },
+    "META": {
+      "score": -0.242,
+      "raw": 0.0,
+      "macro": 0.0,
+      "count": 0,
+      "confidence": 0.0,
+      "recency": 0.0,
+      "geo": -0.242,
+      "haven_beta": -0.6,
+      "monetary": 0.0,
+      "monetary_beta": 0.3
+    },
+    "XLRE": {
+      "score": -0.242,
+      "raw": 0.0,
+      "macro": 0.0,
+      "count": 0,
+      "confidence": 0.0,
+      "recency": 0.0,
+      "geo": -0.242,
+      "haven_beta": -0.6,
+      "monetary": 0.0,
+      "monetary_beta": 0.3
+    },
+    "GOOGL": {
+      "score": -0.242,
+      "raw": 0.0,
+      "macro": 0.0,
+      "count": 0,
+      "confidence": 0.0,
+      "recency": 0.0,
+      "geo": -0.242,
+      "haven_beta": -0.6,
+      "monetary": 0.0,
+      "monetary_beta": 0.3
+    },
+    "GBPUSD": {
+      "score": -0.141,
+      "raw": 0.0,
+      "macro": 0.0,
+      "count": 0,
+      "confidence": 0.0,
+      "recency": 0.0,
+      "geo": -0.141,
+      "haven_beta": -0.35,
+      "monetary": 0.0,
+      "monetary_beta": 0.5
+    },
+    "BTC-USD": {
+      "score": -0.225,
+      "raw": -0.02,
+      "macro": 0.0,
+      "count": 11,
+      "confidence": 0.89,
+      "recency": 0.989,
+      "geo": -0.221,
+      "haven_beta": -0.55,
+      "monetary": 0.0,
+      "monetary_beta": 0.7
+    },
+    "NDX": {
+      "score": -0.362,
+      "raw": 0.0,
+      "macro": 0.0,
+      "count": 0,
+      "confidence": 0.0,
+      "recency": 0.0,
+      "geo": -0.362,
+      "haven_beta": -0.9,
+      "monetary": 0.0,
+      "monetary_beta": 0.85
+    },
+    "NVDA": {
+      "score": -0.242,
+      "raw": 0.0,
+      "macro": 0.0,
+      "count": 0,
+      "confidence": 0.0,
+      "recency": 0.0,
+      "geo": -0.242,
+      "haven_beta": -0.6,
+      "monetary": 0.0,
+      "monetary_beta": 0.3
+    },
+    "XLF": {
+      "score": -0.242,
+      "raw": 0.0,
+      "macro": 0.0,
+      "count": 0,
+      "confidence": 0.0,
+      "recency": 0.0,
+      "geo": -0.242,
+      "haven_beta": -0.6,
+      "monetary": 0.0,
+      "monetary_beta": 0.3
+    },
+    "DOGE-USD": {
+      "score": -0.387,
+      "raw": -2.8,
+      "macro": 0.0,
+      "count": 1,
+      "confidence": 0.42,
+      "recency": 0.154,
+      "geo": -0.342,
+      "haven_beta": -0.85,
+      "monetary": 0.0,
+      "monetary_beta": 0.6
+    },
+    "MSFT": {
+      "score": -0.242,
+      "raw": 0.0,
+      "macro": 0.0,
+      "count": 0,
+      "confidence": 0.0,
+      "recency": 0.0,
+      "geo": -0.242,
+      "haven_beta": -0.6,
+      "monetary": 0.0,
+      "monetary_beta": 0.3
+    },
+    "USDJPY": {
+      "score": -0.161,
+      "raw": 0.0,
+      "macro": 0.0,
+      "count": 0,
+      "confidence": 0.0,
+      "recency": 0.0,
+      "geo": -0.161,
+      "haven_beta": -0.4,
+      "monetary": -0.0,
+      "monetary_beta": -0.45
+    },
+    "BNB-USD": {
+      "score": -0.242,
+      "raw": 0.0,
+      "macro": 0.0,
+      "count": 0,
+      "confidence": 0.0,
+      "recency": 0.0,
+      "geo": -0.242,
+      "haven_beta": -0.6,
+      "monetary": 0.0,
+      "monetary_beta": 0.5
+    },
+    "SOL-USD": {
+      "score": -0.282,
+      "raw": 0.0,
+      "macro": 0.0,
+      "count": 0,
+      "confidence": 0.0,
+      "recency": 0.0,
+      "geo": -0.282,
+      "haven_beta": -0.7,
+      "monetary": 0.0,
+      "monetary_beta": 0.6
+    },
+    "AVAX-USD": {
+      "score": -0.282,
+      "raw": 0.0,
+      "macro": 0.0,
+      "count": 0,
+      "confidence": 0.0,
+      "recency": 0.0,
+      "geo": -0.282,
+      "haven_beta": -0.7,
+      "monetary": 0.0,
+      "monetary_beta": 0.6
+    },
+    "XLI": {
+      "score": -0.242,
+      "raw": 0.0,
+      "macro": 0.0,
+      "count": 0,
+      "confidence": 0.0,
+      "recency": 0.0,
+      "geo": -0.242,
+      "haven_beta": -0.6,
+      "monetary": 0.0,
+      "monetary_beta": 0.3
+    },
+    "XLP": {
+      "score": -0.242,
+      "raw": 0.0,
+      "macro": 0.0,
+      "count": 0,
+      "confidence": 0.0,
+      "recency": 0.0,
+      "geo": -0.242,
+      "haven_beta": -0.6,
+      "monetary": 0.0,
+      "monetary_beta": 0.3
+    },
+    "XLK": {
+      "score": -0.242,
+      "raw": 0.0,
+      "macro": 0.0,
+      "count": 0,
+      "confidence": 0.0,
+      "recency": 0.0,
+      "geo": -0.242,
+      "haven_beta": -0.6,
+      "monetary": 0.0,
+      "monetary_beta": 0.3
     }
   },
   "risk_off": {
-    "level": 0.737,
-    "raw": 2.97,
-    "count": 49,
+    "level": 0.732,
+    "raw": 2.98,
+    "count": 48,
     "top": [
       {
         "title": "Iran war live: IRGC claims Kuwait attack; 3 Iranians killed in Iraq strike",
@@ -6817,12 +6825,6 @@
       }
     ],
     "equity_curve": [
-      {
-        "t": "2026-11-08T17:47:47+00:00",
-        "equity": 9934.67,
-        "capital": 9934.67,
-        "open": 0
-      },
       {
         "t": "2026-11-08T18:02:55+00:00",
         "equity": 9934.67,
@@ -9816,10 +9818,16 @@
         "equity": 9958.13,
         "capital": 9959.13,
         "open": 1
+      },
+      {
+        "t": "2026-12-22T05:36:09+00:00",
+        "equity": 9958.13,
+        "capital": 9959.13,
+        "open": 1
       }
     ],
     "closed_count": 16,
-    "updated_at": "2026-12-22T05:21:00+00:00"
+    "updated_at": "2026-12-22T05:36:09+00:00"
   },
   "closed_this_cycle": [],
   "counts": {
